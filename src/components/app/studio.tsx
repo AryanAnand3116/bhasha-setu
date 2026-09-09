@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { FileText, Printer, Sparkles, Volume2, Wand2 } from "lucide-react";
 import { Badge, Button, Card, CardHeader, Empty, Meter, Select, cn } from "@/components/ui";
 import { VERNACULARS, LANG_MAP, LANGUAGES } from "@/lib/languages";
-import type { VernCode } from "@/lib/translate/lexicon";
+import { TARGET_CODES, type VernCode } from "@/lib/translate/lexicon";
 import { generateLesson } from "@/lib/pedagogy";
 import { confidenceLabel } from "@/lib/translate/engine";
 import { useSpeech } from "@/lib/hooks/use-speech";
@@ -57,7 +57,7 @@ export function Studio({ defaultTarget = "sat" }: { defaultTarget?: string }) {
             <div className="min-w-[130px] flex-1">
               <label className="mb-1.5 block text-[13px] font-medium">Adapt into</label>
               <Select value={to} onChange={(e) => setTo(e.target.value as VernCode)}>
-                {VERNACULARS.filter((v) => ["sat", "hoc", "unr", "kru", "khr", "nag"].includes(v.code)).map((l) => (
+                {VERNACULARS.filter((v) => (TARGET_CODES as string[]).includes(v.code)).map((l) => (
                   <option key={l.code} value={l.code}>{l.name} — {l.native}</option>
                 ))}
               </Select>

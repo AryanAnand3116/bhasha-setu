@@ -1,0 +1,2780 @@
+{
+  "_meta": {
+    "part": "school, verbs, grammar and cross-curricular vocabulary"
+  },
+  "entries": [
+    {
+      "id": "w120",
+      "cat": "classroom",
+      "en": "school",
+      "hi": "विद्यालय",
+      "t": {
+        "sat": "askul",
+        "hoc": "askul",
+        "unr": "askul",
+        "kru": "askul",
+        "khr": "इसकूल",
+        "nag": "इसकूल",
+        "bn": "স্কুল",
+        "or": "ବିଦ୍ୟାଳୟ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w121",
+      "cat": "classroom",
+      "en": "teacher",
+      "hi": "शिक्षक",
+      "t": {
+        "sat": "maset",
+        "hoc": "guru",
+        "unr": "guru",
+        "kru": "guru",
+        "khr": "गुरुजी",
+        "nag": "गुरुजी",
+        "bn": "শিক্ষক",
+        "or": "ଶିକ୍ଷକ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w122",
+      "cat": "classroom",
+      "en": "student",
+      "hi": "छात्र",
+      "t": {
+        "sat": "cetenic",
+        "khr": "छात्र",
+        "nag": "छात्र",
+        "bn": "ছাত্র",
+        "or": "ଛାତ୍ର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w123",
+      "cat": "classroom",
+      "en": "book",
+      "hi": "किताब",
+      "t": {
+        "sat": "puthi",
+        "hoc": "puthi",
+        "unr": "puthi",
+        "kru": "puthi",
+        "khr": "किताब",
+        "nag": "किताब",
+        "bn": "বই",
+        "or": "ବହି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w124",
+      "cat": "classroom",
+      "en": "notebook",
+      "hi": "कॉपी",
+      "t": {
+        "sat": "kapi",
+        "khr": "कापी",
+        "nag": "कापी",
+        "bn": "খাতা",
+        "or": "ଖାତା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w125",
+      "cat": "classroom",
+      "en": "pen",
+      "hi": "कलम",
+      "t": {
+        "sat": "kalam",
+        "hoc": "kalam",
+        "unr": "kalam",
+        "khr": "कलम",
+        "nag": "कलम",
+        "bn": "কলম",
+        "or": "କଲମ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w126",
+      "cat": "classroom",
+      "en": "pencil",
+      "hi": "पेंसिल",
+      "t": {
+        "khr": "पेंसिल",
+        "nag": "पेंसिल",
+        "bn": "পেন্সিল",
+        "or": "ପେନ୍ସିଲ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w127",
+      "cat": "classroom",
+      "en": "blackboard",
+      "hi": "श्यामपट",
+      "t": {
+        "khr": "बोर्ड",
+        "nag": "बोर्ड",
+        "bn": "ব্ল্যাকবোর্ড",
+        "or": "ବ୍ଲାକବୋର୍ଡ"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w128",
+      "cat": "classroom",
+      "en": "class",
+      "hi": "कक्षा",
+      "t": {
+        "sat": "kaksa",
+        "khr": "कच्छा",
+        "nag": "कच्छा",
+        "bn": "শ্রেণি",
+        "or": "ଶ୍ରେଣୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w129",
+      "cat": "classroom",
+      "en": "name",
+      "hi": "नाम",
+      "t": {
+        "sat": "nyutum",
+        "hoc": "nutum",
+        "unr": "nutum",
+        "kru": "nam",
+        "khr": "नाम",
+        "nag": "नाम",
+        "bn": "নাম",
+        "or": "ନାମ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w130",
+      "cat": "classroom",
+      "en": "word",
+      "hi": "शब्द",
+      "t": {
+        "sat": "kaji",
+        "hoc": "kaji",
+        "unr": "kaji",
+        "khr": "शब्द",
+        "nag": "शब्द",
+        "bn": "শব্দ",
+        "or": "ଶବ୍ଦ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w131",
+      "cat": "classroom",
+      "en": "letter",
+      "hi": "अक्षर",
+      "t": {
+        "sat": "ol",
+        "khr": "अच्छर",
+        "nag": "अच्छर",
+        "bn": "অক্ষর",
+        "or": "ଅକ୍ଷର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w132",
+      "cat": "classroom",
+      "en": "question",
+      "hi": "प्रश्न",
+      "t": {
+        "sat": "kukli",
+        "hoc": "kuli",
+        "unr": "kuli",
+        "khr": "सवाल",
+        "nag": "सवाल",
+        "bn": "প্রশ্ন",
+        "or": "ପ୍ରଶ୍ନ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w133",
+      "cat": "classroom",
+      "en": "answer",
+      "hi": "उत्तर",
+      "t": {
+        "sat": "ruar",
+        "khr": "जवाब",
+        "nag": "जवाब",
+        "bn": "উত্তর",
+        "or": "ଉତ୍ତର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w134",
+      "cat": "classroom",
+      "en": "story",
+      "hi": "कहानी",
+      "t": {
+        "sat": "kahni",
+        "hoc": "kahni",
+        "unr": "kahni",
+        "khr": "कहनी",
+        "nag": "कहनी",
+        "bn": "গল্প",
+        "or": "ଗପ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w135",
+      "cat": "classroom",
+      "en": "song",
+      "hi": "गीत",
+      "t": {
+        "sat": "sereny",
+        "hoc": "durang",
+        "unr": "durang",
+        "khr": "गीत",
+        "nag": "गीत",
+        "bn": "গান",
+        "or": "ଗୀତ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w136",
+      "cat": "classroom",
+      "en": "game",
+      "hi": "खेल",
+      "t": {
+        "sat": "enec",
+        "khr": "खेल",
+        "nag": "खेल",
+        "bn": "খেলা",
+        "or": "ଖେଳ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w137",
+      "cat": "classroom",
+      "en": "homework",
+      "hi": "गृहकार्य",
+      "t": {
+        "khr": "घर के काम",
+        "nag": "घर के काम",
+        "bn": "বাড়ির কাজ",
+        "or": "ଘର କାମ"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w138",
+      "cat": "classroom",
+      "en": "holiday",
+      "hi": "छुट्टी",
+      "t": {
+        "sat": "chutti",
+        "khr": "छुट्टी",
+        "nag": "छुट्टी",
+        "bn": "ছুটি",
+        "or": "ଛୁଟି"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w150",
+      "cat": "verb",
+      "en": "come",
+      "hi": "आना",
+      "t": {
+        "sat": "hec",
+        "hoc": "hiju",
+        "unr": "hiju",
+        "kru": "barna",
+        "khr": "आव",
+        "nag": "आव",
+        "bn": "আসা",
+        "or": "ଆସିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w151",
+      "cat": "verb",
+      "en": "go",
+      "hi": "जाना",
+      "t": {
+        "sat": "calak",
+        "hoc": "seno",
+        "unr": "seno",
+        "kru": "kalna",
+        "khr": "जा",
+        "nag": "जा",
+        "bn": "যাওয়া",
+        "or": "ଯିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w152",
+      "cat": "verb",
+      "en": "eat",
+      "hi": "खाना",
+      "t": {
+        "sat": "jom",
+        "hoc": "jom",
+        "unr": "jom",
+        "kru": "onna",
+        "khr": "खा",
+        "nag": "खा",
+        "bn": "খাওয়া",
+        "or": "ଖାଇବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w153",
+      "cat": "verb",
+      "en": "drink",
+      "hi": "पीना",
+      "t": {
+        "sat": "nyu",
+        "hoc": "nu",
+        "unr": "nu",
+        "kru": "una",
+        "khr": "पी",
+        "nag": "पी",
+        "bn": "পান করা",
+        "or": "ପିଇବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w154",
+      "cat": "verb",
+      "en": "see",
+      "hi": "देखना",
+      "t": {
+        "sat": "nyel",
+        "hoc": "nel",
+        "unr": "nel",
+        "khr": "देख",
+        "nag": "देख",
+        "bn": "দেখা",
+        "or": "ଦେଖିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w155",
+      "cat": "verb",
+      "en": "hear",
+      "hi": "सुनना",
+      "t": {
+        "sat": "anyjom",
+        "hoc": "ayum",
+        "unr": "ayum",
+        "khr": "सुन",
+        "nag": "सुन",
+        "bn": "শোনা",
+        "or": "ଶୁଣିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w156",
+      "cat": "verb",
+      "en": "speak",
+      "hi": "बोलना",
+      "t": {
+        "sat": "ror",
+        "hoc": "kaji",
+        "unr": "kaji",
+        "khr": "बोल",
+        "nag": "बोल",
+        "bn": "বলা",
+        "or": "କହିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w157",
+      "cat": "verb",
+      "en": "read",
+      "hi": "पढ़ना",
+      "t": {
+        "sat": "parhaw",
+        "hoc": "parhao",
+        "unr": "parhao",
+        "khr": "पढ़",
+        "nag": "पढ़",
+        "bn": "পড়া",
+        "or": "ପଢ଼ିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w158",
+      "cat": "verb",
+      "en": "write",
+      "hi": "लिखना",
+      "t": {
+        "sat": "ol",
+        "hoc": "ol",
+        "unr": "ol",
+        "khr": "लिख",
+        "nag": "लिख",
+        "bn": "লেখা",
+        "or": "ଲେଖିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w159",
+      "cat": "verb",
+      "en": "learn",
+      "hi": "सीखना",
+      "t": {
+        "sat": "itun",
+        "hoc": "itu",
+        "unr": "itu",
+        "khr": "सीख",
+        "nag": "सीख",
+        "bn": "শেখা",
+        "or": "ଶିଖିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w160",
+      "cat": "verb",
+      "en": "teach",
+      "hi": "पढ़ाना",
+      "t": {
+        "sat": "itun",
+        "khr": "पढ़ाव",
+        "nag": "पढ़ाव",
+        "bn": "পড়ানো",
+        "or": "ପଢ଼ାଇବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w161",
+      "cat": "verb",
+      "en": "sit",
+      "hi": "बैठना",
+      "t": {
+        "sat": "durup",
+        "hoc": "dub",
+        "unr": "dub",
+        "khr": "बैठ",
+        "nag": "बैठ",
+        "bn": "বসা",
+        "or": "ବସିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w162",
+      "cat": "verb",
+      "en": "stand",
+      "hi": "खड़ा होना",
+      "t": {
+        "sat": "tingu",
+        "hoc": "tingu",
+        "unr": "tingu",
+        "khr": "ठाढ़ हो",
+        "nag": "ठाढ़ हो",
+        "bn": "দাঁড়ানো",
+        "or": "ଠିଆ ହେବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w163",
+      "cat": "verb",
+      "en": "walk",
+      "hi": "चलना",
+      "t": {
+        "sat": "calak",
+        "hoc": "seno",
+        "unr": "seno",
+        "khr": "चल",
+        "nag": "चल",
+        "bn": "হাঁটা",
+        "or": "ଚାଲିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w164",
+      "cat": "verb",
+      "en": "run",
+      "hi": "दौड़ना",
+      "t": {
+        "sat": "nyir",
+        "hoc": "nir",
+        "unr": "nir",
+        "khr": "दउड़",
+        "nag": "दउड़",
+        "bn": "দৌড়ানো",
+        "or": "ଦଉଡ଼ିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w165",
+      "cat": "verb",
+      "en": "play",
+      "hi": "खेलना",
+      "t": {
+        "sat": "enec",
+        "hoc": "eluang",
+        "unr": "eluang",
+        "khr": "खेल",
+        "nag": "खेल",
+        "bn": "খেলা",
+        "or": "ଖେଳିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w166",
+      "cat": "verb",
+      "en": "sleep",
+      "hi": "सोना",
+      "t": {
+        "sat": "giti",
+        "hoc": "giti",
+        "unr": "giti",
+        "khr": "सूत",
+        "nag": "सूत",
+        "bn": "ঘুমানো",
+        "or": "ଶୋଇବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w167",
+      "cat": "verb",
+      "en": "give",
+      "hi": "देना",
+      "t": {
+        "sat": "em",
+        "hoc": "em",
+        "unr": "em",
+        "khr": "दे",
+        "nag": "दे",
+        "bn": "দেওয়া",
+        "or": "ଦେବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w168",
+      "cat": "verb",
+      "en": "take",
+      "hi": "लेना",
+      "t": {
+        "sat": "idi",
+        "hoc": "idi",
+        "unr": "idi",
+        "khr": "ले",
+        "nag": "ले",
+        "bn": "নেওয়া",
+        "or": "ନେବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w169",
+      "cat": "verb",
+      "en": "bring",
+      "hi": "लाना",
+      "t": {
+        "sat": "agu",
+        "hoc": "agu",
+        "unr": "agu",
+        "khr": "ला",
+        "nag": "ला",
+        "bn": "আনা",
+        "or": "ଆଣିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w170",
+      "cat": "verb",
+      "en": "open",
+      "hi": "खोलना",
+      "t": {
+        "sat": "jharao",
+        "khr": "खोल",
+        "nag": "खोल",
+        "bn": "খোলা",
+        "or": "ଖୋଲିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w171",
+      "cat": "verb",
+      "en": "close",
+      "hi": "बंद करना",
+      "t": {
+        "sat": "bandao",
+        "khr": "बंद कर",
+        "nag": "बंद कर",
+        "bn": "বন্ধ করা",
+        "or": "ବନ୍ଦ କରିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w172",
+      "cat": "verb",
+      "en": "understand",
+      "hi": "समझना",
+      "t": {
+        "sat": "bujhaw",
+        "hoc": "atkar",
+        "unr": "atkar",
+        "khr": "बुझ",
+        "nag": "बुझ",
+        "bn": "বোঝা",
+        "or": "ବୁଝିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w173",
+      "cat": "verb",
+      "en": "ask",
+      "hi": "पूछना",
+      "t": {
+        "sat": "kuli",
+        "hoc": "kuli",
+        "unr": "kuli",
+        "khr": "पूछ",
+        "nag": "पूछ",
+        "bn": "জিজ্ঞাসা করা",
+        "or": "ପଚାରିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w174",
+      "cat": "verb",
+      "en": "count",
+      "hi": "गिनना",
+      "t": {
+        "sat": "lekha",
+        "hoc": "lekha",
+        "unr": "lekha",
+        "khr": "गिन",
+        "nag": "गिन",
+        "bn": "গোনা",
+        "or": "ଗଣିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w175",
+      "cat": "verb",
+      "en": "wash",
+      "hi": "धोना",
+      "t": {
+        "sat": "abung",
+        "khr": "धो",
+        "nag": "धो",
+        "bn": "ধোয়া",
+        "or": "ଧୋଇବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w176",
+      "cat": "verb",
+      "en": "work",
+      "hi": "काम करना",
+      "t": {
+        "sat": "kami",
+        "hoc": "kami",
+        "unr": "kami",
+        "khr": "काम कर",
+        "nag": "काम कर",
+        "bn": "কাজ করা",
+        "or": "କାମ କରିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w177",
+      "cat": "verb",
+      "en": "help",
+      "hi": "मदद करना",
+      "t": {
+        "sat": "gohao",
+        "khr": "मदद कर",
+        "nag": "मदद कर",
+        "bn": "সাহায্য করা",
+        "or": "ସାହାଯ୍ୟ କରିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w178",
+      "cat": "verb",
+      "en": "know",
+      "hi": "जानना",
+      "t": {
+        "sat": "badae",
+        "hoc": "baday",
+        "unr": "baday",
+        "khr": "जान",
+        "nag": "जान",
+        "bn": "জানা",
+        "or": "ଜାଣିବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w179",
+      "cat": "verb",
+      "en": "want",
+      "hi": "चाहना",
+      "t": {
+        "sat": "sanan",
+        "khr": "चाह",
+        "nag": "चाह",
+        "bn": "চাওয়া",
+        "or": "ଚାହିଁବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w180",
+      "cat": "verb",
+      "en": "do",
+      "hi": "करना",
+      "t": {
+        "sat": "kami",
+        "khr": "कर",
+        "nag": "कर",
+        "bn": "করা",
+        "or": "କରିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w181",
+      "cat": "verb",
+      "en": "sing",
+      "hi": "गाना",
+      "t": {
+        "sat": "sereny",
+        "hoc": "durang",
+        "unr": "durang",
+        "khr": "गा",
+        "nag": "गा",
+        "bn": "গান গাওয়া",
+        "or": "ଗାଇବା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w182",
+      "cat": "verb",
+      "en": "laugh",
+      "hi": "हँसना",
+      "t": {
+        "sat": "landa",
+        "hoc": "landa",
+        "unr": "landa",
+        "khr": "हँस",
+        "nag": "हँस",
+        "bn": "হাসা",
+        "or": "ହସିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w183",
+      "cat": "verb",
+      "en": "cry",
+      "hi": "रोना",
+      "t": {
+        "sat": "rak",
+        "hoc": "rak",
+        "unr": "rak",
+        "khr": "रो",
+        "nag": "रो",
+        "bn": "কাঁদা",
+        "or": "କାନ୍ଦିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w200",
+      "cat": "adjective",
+      "en": "big",
+      "hi": "बड़ा",
+      "t": {
+        "sat": "marang",
+        "hoc": "marang",
+        "unr": "marang",
+        "khr": "बड़",
+        "nag": "बड़",
+        "bn": "বড়",
+        "or": "ବଡ଼"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w201",
+      "cat": "adjective",
+      "en": "small",
+      "hi": "छोटा",
+      "t": {
+        "sat": "hudiny",
+        "hoc": "huring",
+        "unr": "huring",
+        "khr": "छोट",
+        "nag": "छोट",
+        "bn": "ছোট",
+        "or": "ଛୋଟ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w202",
+      "cat": "adjective",
+      "en": "good",
+      "hi": "अच्छा",
+      "t": {
+        "sat": "bes",
+        "hoc": "bugin",
+        "unr": "bugin",
+        "khr": "नीक",
+        "nag": "नीक",
+        "bn": "ভালো",
+        "or": "ଭଲ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w203",
+      "cat": "adjective",
+      "en": "bad",
+      "hi": "बुरा",
+      "t": {
+        "sat": "banbes",
+        "hoc": "etka",
+        "unr": "etka",
+        "khr": "खराब",
+        "nag": "खराब",
+        "bn": "খারাপ",
+        "or": "ଖରାପ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w204",
+      "cat": "adjective",
+      "en": "new",
+      "hi": "नया",
+      "t": {
+        "sat": "nawa",
+        "hoc": "nawa",
+        "unr": "nawa",
+        "khr": "नया",
+        "nag": "नया",
+        "bn": "নতুন",
+        "or": "ନୂଆ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w205",
+      "cat": "adjective",
+      "en": "old",
+      "hi": "पुराना",
+      "t": {
+        "sat": "mare",
+        "hoc": "mare",
+        "unr": "mare",
+        "khr": "पुरान",
+        "nag": "पुरान",
+        "bn": "পুরানো",
+        "or": "ପୁରୁଣା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w206",
+      "cat": "adjective",
+      "en": "hot",
+      "hi": "गरम",
+      "t": {
+        "sat": "rapa",
+        "hoc": "lolo",
+        "unr": "lolo",
+        "khr": "गरम",
+        "nag": "गरम",
+        "bn": "গরম",
+        "or": "ଗରମ"
+      },
+      "v": [
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w207",
+      "cat": "adjective",
+      "en": "cold",
+      "hi": "ठंडा",
+      "t": {
+        "sat": "rabang",
+        "hoc": "rabang",
+        "unr": "rabang",
+        "khr": "ठंढा",
+        "nag": "ठंढा",
+        "bn": "ঠান্ডা",
+        "or": "ଥଣ୍ଡା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w208",
+      "cat": "adjective",
+      "en": "clean",
+      "hi": "साफ़",
+      "t": {
+        "sat": "bes",
+        "khr": "साफ",
+        "nag": "साफ",
+        "bn": "পরিষ্কার",
+        "or": "ପରିଷ୍କାର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w209",
+      "cat": "adjective",
+      "en": "dirty",
+      "hi": "गंदा",
+      "t": {
+        "sat": "merhet",
+        "khr": "गंदा",
+        "nag": "गंदा",
+        "bn": "নোংরা",
+        "or": "ମଇଳା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w210",
+      "cat": "adjective",
+      "en": "many",
+      "hi": "बहुत",
+      "t": {
+        "sat": "pura",
+        "hoc": "pura",
+        "unr": "pura",
+        "khr": "बहुत",
+        "nag": "बहुत",
+        "bn": "অনেক",
+        "or": "ବହୁତ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w211",
+      "cat": "adjective",
+      "en": "few",
+      "hi": "थोड़ा",
+      "t": {
+        "sat": "kate",
+        "khr": "थोड़",
+        "nag": "थोड़",
+        "bn": "অল্প",
+        "or": "ଅଳ୍ପ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w212",
+      "cat": "adjective",
+      "en": "beautiful",
+      "hi": "सुंदर",
+      "t": {
+        "sat": "sunder",
+        "khr": "सुंदर",
+        "nag": "सुंदर",
+        "bn": "সুন্দর",
+        "or": "ସୁନ୍ଦର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w213",
+      "cat": "adjective",
+      "en": "long",
+      "hi": "लंबा",
+      "t": {
+        "sat": "jilingj",
+        "khr": "लमहर",
+        "nag": "लमहर",
+        "bn": "লম্বা",
+        "or": "ଲମ୍ବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w214",
+      "cat": "adjective",
+      "en": "happy",
+      "hi": "खुश",
+      "t": {
+        "sat": "raska",
+        "hoc": "raska",
+        "unr": "raska",
+        "khr": "खुस",
+        "nag": "खुस",
+        "bn": "খুশি",
+        "or": "ଖୁସି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w215",
+      "cat": "adjective",
+      "en": "sad",
+      "hi": "उदास",
+      "t": {
+        "sat": "duk",
+        "hoc": "duk",
+        "unr": "duk",
+        "khr": "दुखी",
+        "nag": "दुखी",
+        "bn": "দুঃখী",
+        "or": "ଦୁଃଖୀ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w230",
+      "cat": "pronoun",
+      "en": "I",
+      "hi": "मैं",
+      "t": {
+        "sat": "iny",
+        "hoc": "ainy",
+        "unr": "ainy",
+        "kru": "en",
+        "khr": "हम",
+        "nag": "हाम",
+        "bn": "আমি",
+        "or": "ମୁଁ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w231",
+      "cat": "pronoun",
+      "en": "you",
+      "hi": "तुम",
+      "t": {
+        "sat": "am",
+        "hoc": "am",
+        "unr": "am",
+        "kru": "nin",
+        "khr": "तोंय",
+        "nag": "तोर",
+        "bn": "তুমি",
+        "or": "ତୁମେ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w232",
+      "cat": "pronoun",
+      "en": "we",
+      "hi": "हम",
+      "t": {
+        "sat": "abo",
+        "hoc": "abu",
+        "unr": "abu",
+        "kru": "nam",
+        "khr": "हमनी",
+        "nag": "हमनी",
+        "bn": "আমরা",
+        "or": "ଆମେ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w233",
+      "cat": "pronoun",
+      "en": "he",
+      "hi": "वह",
+      "t": {
+        "sat": "uni",
+        "hoc": "ini",
+        "unr": "ini",
+        "khr": "ऊ",
+        "nag": "ऊ",
+        "bn": "সে",
+        "or": "ସେ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w234",
+      "cat": "pronoun",
+      "en": "they",
+      "hi": "वे",
+      "t": {
+        "sat": "ako",
+        "hoc": "ako",
+        "unr": "ako",
+        "khr": "ऊमन",
+        "nag": "ऊमन",
+        "bn": "তারা",
+        "or": "ସେମାନେ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w235",
+      "cat": "pronoun",
+      "en": "this",
+      "hi": "यह",
+      "t": {
+        "sat": "nui",
+        "hoc": "nia",
+        "unr": "nea",
+        "khr": "ई",
+        "nag": "ई",
+        "bn": "এই",
+        "or": "ଏହି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w236",
+      "cat": "pronoun",
+      "en": "that",
+      "hi": "वह",
+      "t": {
+        "sat": "ona",
+        "hoc": "ena",
+        "unr": "ena",
+        "khr": "ऊ",
+        "nag": "ऊ",
+        "bn": "ওই",
+        "or": "ସେହି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w237",
+      "cat": "pronoun",
+      "en": "my",
+      "hi": "मेरा",
+      "t": {
+        "sat": "inak",
+        "hoc": "ainya",
+        "unr": "ainya",
+        "khr": "हमर",
+        "nag": "हामर",
+        "bn": "আমার",
+        "or": "ମୋର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w238",
+      "cat": "pronoun",
+      "en": "your",
+      "hi": "तुम्हारा",
+      "t": {
+        "sat": "amak",
+        "hoc": "ama",
+        "unr": "ama",
+        "khr": "तोंहर",
+        "nag": "तोर",
+        "bn": "তোমার",
+        "or": "ତୁମର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w250",
+      "cat": "question",
+      "en": "what",
+      "hi": "क्या",
+      "t": {
+        "sat": "cet",
+        "hoc": "cikan",
+        "unr": "cikan",
+        "kru": "endr",
+        "khr": "का",
+        "nag": "का",
+        "bn": "কী",
+        "or": "କଣ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w251",
+      "cat": "question",
+      "en": "who",
+      "hi": "कौन",
+      "t": {
+        "sat": "okoe",
+        "hoc": "okoe",
+        "unr": "okoe",
+        "kru": "ner",
+        "khr": "के",
+        "nag": "के",
+        "bn": "কে",
+        "or": "କିଏ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w252",
+      "cat": "question",
+      "en": "where",
+      "hi": "कहाँ",
+      "t": {
+        "sat": "okare",
+        "hoc": "okare",
+        "unr": "okare",
+        "kru": "ekase",
+        "khr": "कहाँ",
+        "nag": "कहाँ",
+        "bn": "কোথায়",
+        "or": "କେଉଁଠି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w253",
+      "cat": "question",
+      "en": "when",
+      "hi": "कब",
+      "t": {
+        "sat": "tis",
+        "hoc": "cimta",
+        "unr": "cimta",
+        "khr": "कब",
+        "nag": "कब",
+        "bn": "কখন",
+        "or": "କେବେ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w254",
+      "cat": "question",
+      "en": "why",
+      "hi": "क्यों",
+      "t": {
+        "sat": "cedak",
+        "hoc": "cikanate",
+        "unr": "cikanate",
+        "khr": "काहे",
+        "nag": "काहे",
+        "bn": "কেন",
+        "or": "କାହିଁକି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w255",
+      "cat": "question",
+      "en": "how",
+      "hi": "कैसे",
+      "t": {
+        "sat": "cet leka",
+        "hoc": "cilka",
+        "unr": "cilka",
+        "khr": "कइसन",
+        "nag": "कइसन",
+        "bn": "কেমন",
+        "or": "କିପରି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w256",
+      "cat": "question",
+      "en": "how many",
+      "hi": "कितने",
+      "t": {
+        "sat": "tinak",
+        "hoc": "tinak",
+        "unr": "tinak",
+        "khr": "केतना",
+        "nag": "केतना",
+        "bn": "কতগুলো",
+        "or": "କେତେ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w270",
+      "cat": "greeting",
+      "en": "hello",
+      "hi": "नमस्ते",
+      "t": {
+        "sat": "johar",
+        "hoc": "johar",
+        "unr": "johar",
+        "kru": "jai johar",
+        "khr": "जोहार",
+        "nag": "जोहार",
+        "bn": "নমস্কার",
+        "or": "ନମସ୍କାର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w271",
+      "cat": "greeting",
+      "en": "yes",
+      "hi": "हाँ",
+      "t": {
+        "sat": "hã",
+        "hoc": "hõ",
+        "unr": "hõ",
+        "kru": "hã",
+        "khr": "हँ",
+        "nag": "हँ",
+        "bn": "হ্যাঁ",
+        "or": "ହଁ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w272",
+      "cat": "greeting",
+      "en": "no",
+      "hi": "नहीं",
+      "t": {
+        "sat": "bang",
+        "hoc": "ka",
+        "unr": "ka",
+        "kru": "mala",
+        "khr": "नाय",
+        "nag": "नाय",
+        "bn": "না",
+        "or": "ନା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w273",
+      "cat": "greeting",
+      "en": "thank you",
+      "hi": "धन्यवाद",
+      "t": {
+        "sat": "sarhaw",
+        "hoc": "sarhaw",
+        "unr": "sarhaw",
+        "khr": "धनबाद",
+        "nag": "धनबाद",
+        "bn": "ধন্যবাদ",
+        "or": "ଧନ୍ୟବାଦ"
+      },
+      "v": [
+        "sat",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w274",
+      "cat": "greeting",
+      "en": "sorry",
+      "hi": "माफ़ करना",
+      "t": {
+        "khr": "माफ करा",
+        "nag": "माफ करा",
+        "bn": "দুঃখিত",
+        "or": "କ୍ଷମା କରନ୍ତୁ"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w275",
+      "cat": "greeting",
+      "en": "please",
+      "hi": "कृपया",
+      "t": {
+        "khr": "किरपा करके",
+        "nag": "किरपा करके",
+        "bn": "দয়া করে",
+        "or": "ଦୟାକରି"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w290",
+      "cat": "math",
+      "en": "add",
+      "hi": "जोड़",
+      "t": {
+        "sat": "jorao",
+        "khr": "जोड़",
+        "nag": "जोड़",
+        "bn": "যোগ",
+        "or": "ଯୋଗ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w291",
+      "cat": "math",
+      "en": "subtract",
+      "hi": "घटाव",
+      "t": {
+        "sat": "ghatao",
+        "khr": "घटाव",
+        "nag": "घटाव",
+        "bn": "বিয়োগ",
+        "or": "ବିୟୋଗ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w292",
+      "cat": "math",
+      "en": "multiply",
+      "hi": "गुणा",
+      "t": {
+        "khr": "गुना",
+        "nag": "गुना",
+        "bn": "গুণ",
+        "or": "ଗୁଣନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w293",
+      "cat": "math",
+      "en": "divide",
+      "hi": "भाग",
+      "t": {
+        "khr": "भाग",
+        "nag": "भाग",
+        "bn": "ভাগ",
+        "or": "ହରଣ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w294",
+      "cat": "math",
+      "en": "number",
+      "hi": "संख्या",
+      "t": {
+        "sat": "lekha",
+        "khr": "गिनती",
+        "nag": "गिनती",
+        "bn": "সংখ্যা",
+        "or": "ସଂଖ୍ୟା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w295",
+      "cat": "math",
+      "en": "shape",
+      "hi": "आकार",
+      "t": {
+        "sat": "rup",
+        "khr": "रूप",
+        "nag": "रूप",
+        "bn": "আকার",
+        "or": "ଆକାର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w296",
+      "cat": "math",
+      "en": "circle",
+      "hi": "गोल",
+      "t": {
+        "sat": "gol",
+        "khr": "गोल",
+        "nag": "गोल",
+        "bn": "বৃত্ত",
+        "or": "ବୃତ୍ତ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w297",
+      "cat": "math",
+      "en": "line",
+      "hi": "रेखा",
+      "t": {
+        "khr": "लकीर",
+        "nag": "लकीर",
+        "bn": "রেখা",
+        "or": "ରେଖା"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w298",
+      "cat": "math",
+      "en": "more",
+      "hi": "ज़्यादा",
+      "t": {
+        "sat": "adi",
+        "khr": "जादा",
+        "nag": "जादा",
+        "bn": "বেশি",
+        "or": "ଅଧିକ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w299",
+      "cat": "math",
+      "en": "less",
+      "hi": "कम",
+      "t": {
+        "sat": "kam",
+        "khr": "कम",
+        "nag": "कम",
+        "bn": "কম",
+        "or": "କମ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w310",
+      "cat": "science",
+      "en": "plant",
+      "hi": "पौधा",
+      "t": {
+        "sat": "janum daru",
+        "hoc": "daru",
+        "unr": "daru",
+        "khr": "गाछ",
+        "nag": "गाछ",
+        "bn": "গাছ",
+        "or": "ଗଛ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w311",
+      "cat": "science",
+      "en": "animal",
+      "hi": "जानवर",
+      "t": {
+        "sat": "jantu",
+        "khr": "जानवर",
+        "nag": "जानवर",
+        "bn": "প্রাণী",
+        "or": "ପ୍ରାଣୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w312",
+      "cat": "science",
+      "en": "health",
+      "hi": "स्वास्थ्य",
+      "t": {
+        "sat": "bes hormo",
+        "khr": "सेहत",
+        "nag": "सेहत",
+        "bn": "স্বাস্থ্য",
+        "or": "ସ୍ୱାସ୍ଥ୍ୟ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w313",
+      "cat": "science",
+      "en": "medicine",
+      "hi": "दवा",
+      "t": {
+        "sat": "ran",
+        "hoc": "ran",
+        "unr": "ran",
+        "khr": "दवाई",
+        "nag": "दवाई",
+        "bn": "ওষুধ",
+        "or": "ଔଷଧ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w314",
+      "cat": "science",
+      "en": "sick",
+      "hi": "बीमार",
+      "t": {
+        "sat": "ruga",
+        "hoc": "ruga",
+        "unr": "ruga",
+        "khr": "बेमार",
+        "nag": "बेमार",
+        "bn": "অসুস্থ",
+        "or": "ଅସୁସ୍ଥ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w315",
+      "cat": "science",
+      "en": "season",
+      "hi": "मौसम",
+      "t": {
+        "khr": "मौसम",
+        "nag": "मौसम",
+        "bn": "ঋতু",
+        "or": "ଋତୁ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w316",
+      "cat": "science",
+      "en": "food chain",
+      "hi": "आहार शृंखला",
+      "t": {
+        "bn": "খাদ্য শৃঙ্খল",
+        "or": "ଖାଦ୍ୟ ଶୃଙ୍ଖଳା"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w317",
+      "cat": "science",
+      "en": "earth",
+      "hi": "पृथ्वी",
+      "t": {
+        "sat": "ote",
+        "hoc": "ote",
+        "unr": "ote",
+        "khr": "धरती",
+        "nag": "धरती",
+        "bn": "পৃথিবী",
+        "or": "ପୃଥିବୀ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w330",
+      "cat": "classroom",
+      "en": "market",
+      "hi": "बाज़ार",
+      "t": {
+        "sat": "hat",
+        "hoc": "hat",
+        "unr": "hat",
+        "kru": "hat",
+        "khr": "हाट",
+        "nag": "हाट",
+        "bn": "বাজার",
+        "or": "ବଜାର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w331",
+      "cat": "classroom",
+      "en": "money",
+      "hi": "पैसा",
+      "t": {
+        "sat": "taka",
+        "hoc": "taka",
+        "unr": "taka",
+        "khr": "पइसा",
+        "nag": "पइसा",
+        "bn": "টাকা",
+        "or": "ଟଙ୍କା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w332",
+      "cat": "classroom",
+      "en": "clothes",
+      "hi": "कपड़ा",
+      "t": {
+        "sat": "kicric",
+        "khr": "कपड़ा",
+        "nag": "कपड़ा",
+        "bn": "কাপড়",
+        "or": "ଲୁଗା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w333",
+      "cat": "classroom",
+      "en": "door",
+      "hi": "दरवाज़ा",
+      "t": {
+        "sat": "duar",
+        "khr": "दुआर",
+        "nag": "दुआर",
+        "bn": "দরজা",
+        "or": "କବାଟ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w334",
+      "cat": "classroom",
+      "en": "water pot",
+      "hi": "घड़ा",
+      "t": {
+        "sat": "cattu",
+        "khr": "घइला",
+        "nag": "घइला",
+        "bn": "কলসি",
+        "or": "ମାଠିଆ"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w335",
+      "cat": "classroom",
+      "en": "toilet",
+      "hi": "शौचालय",
+      "t": {
+        "khr": "पखाना",
+        "nag": "पखाना",
+        "bn": "শৌচালয়",
+        "or": "ପାଇଖାନା"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w336",
+      "cat": "classroom",
+      "en": "soap",
+      "hi": "साबुन",
+      "t": {
+        "sat": "sabun",
+        "khr": "साबुन",
+        "nag": "साबुन",
+        "bn": "সাবান",
+        "or": "ସାବୁନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w340",
+      "cat": "classroom",
+      "en": "mathematics",
+      "hi": "गणित",
+      "t": {
+        "khr": "गणित",
+        "nag": "गणित",
+        "bn": "গণিত",
+        "or": "ଗଣିତ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w341",
+      "cat": "classroom",
+      "en": "science",
+      "hi": "विज्ञान",
+      "t": {
+        "khr": "विज्ञान",
+        "nag": "विज्ञान",
+        "bn": "বিজ্ঞান",
+        "or": "ବିଜ୍ଞାନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w342",
+      "cat": "classroom",
+      "en": "language",
+      "hi": "भाषा",
+      "t": {
+        "sat": "parsi",
+        "hoc": "jagar",
+        "unr": "jagar",
+        "khr": "भासा",
+        "nag": "भासा",
+        "bn": "ভাষা",
+        "or": "ଭାଷା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w343",
+      "cat": "classroom",
+      "en": "hindi",
+      "hi": "हिंदी",
+      "t": {
+        "khr": "हिंदी",
+        "nag": "हिंदी",
+        "bn": "হিন্দি",
+        "or": "ହିନ୍ଦୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w344",
+      "cat": "classroom",
+      "en": "english",
+      "hi": "अंग्रेज़ी",
+      "t": {
+        "khr": "अंगरेजी",
+        "nag": "अंगरेजी",
+        "bn": "ইংরেজি",
+        "or": "ଇଂରାଜୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w345",
+      "cat": "classroom",
+      "en": "subject",
+      "hi": "विषय",
+      "t": {
+        "khr": "विसय",
+        "nag": "विसय",
+        "bn": "বিষয়",
+        "or": "ବିଷୟ"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w346",
+      "cat": "classroom",
+      "en": "exam",
+      "hi": "परीक्षा",
+      "t": {
+        "khr": "परीच्छा",
+        "nag": "परीच्छा",
+        "bn": "পরীক্ষা",
+        "or": "ପରୀକ୍ଷା"
+      },
+      "v": [
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w347",
+      "cat": "classroom",
+      "en": "paper",
+      "hi": "कागज़",
+      "t": {
+        "sat": "kagoj",
+        "khr": "कागज",
+        "nag": "कागज",
+        "bn": "কাগজ",
+        "or": "କାଗଜ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w348",
+      "cat": "verb",
+      "en": "pour",
+      "hi": "पिलाना",
+      "t": {
+        "khr": "पिला",
+        "nag": "पिला",
+        "bn": "খাওয়ানো",
+        "or": "ପିଆଇବା"
+      },
+      "v": [
+        "khr",
+        "nag"
+      ]
+    },
+    {
+      "id": "w349",
+      "cat": "verb",
+      "en": "think",
+      "hi": "सोचना",
+      "t": {
+        "sat": "uyhar",
+        "khr": "सोच",
+        "nag": "सोच",
+        "bn": "ভাবা",
+        "or": "ଭାବିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w350",
+      "cat": "verb",
+      "en": "remember",
+      "hi": "याद करना",
+      "t": {
+        "khr": "याद कर",
+        "nag": "याद कर",
+        "bn": "মনে রাখা",
+        "or": "ମନେ ରଖିବା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w351",
+      "cat": "adjective",
+      "en": "easy",
+      "hi": "आसान",
+      "t": {
+        "khr": "आसान",
+        "nag": "आसान",
+        "bn": "সহজ",
+        "or": "ସହଜ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w352",
+      "cat": "adjective",
+      "en": "difficult",
+      "hi": "कठिन",
+      "t": {
+        "khr": "कठिन",
+        "nag": "कठिन",
+        "bn": "কঠিন",
+        "or": "କଠିନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w353",
+      "cat": "adjective",
+      "en": "right",
+      "hi": "सही",
+      "t": {
+        "sat": "thik",
+        "khr": "ठीक",
+        "nag": "ठीक",
+        "bn": "ঠিক",
+        "or": "ଠିକ୍"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w354",
+      "cat": "adjective",
+      "en": "wrong",
+      "hi": "गलत",
+      "t": {
+        "khr": "गलत",
+        "nag": "गलत",
+        "bn": "ভুল",
+        "or": "ଭୁଲ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    }
+  ]
+}

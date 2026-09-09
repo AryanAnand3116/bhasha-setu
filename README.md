@@ -23,12 +23,12 @@ Bhasha Setu closes those three gaps.
 
 | | |
 |---|---|
-| **Live translate** | Hindi/English → six tribal mother tongues, with per-sentence confidence, word-level provenance (which words the engine actually knew), an auto-built glossary for the blackboard, dictation, read-aloud, and a full-screen classroom display. |
+| **Live translate** | Hindi/English → eight mother tongues (Santali, Ho, Mundari, Kurukh, Khortha, Nagpuri, Bengali, Odia), with per-sentence confidence, word-level provenance (which words the engine actually knew), an auto-built glossary for the blackboard, dictation, read-aloud, and a full-screen classroom display. |
 | **Lesson library** | 12 lessons across Grades 1–5, authored mother-tongue-first with the Hindi bridge text under every line, illustrated word cards, read-aloud, and a scored comprehension quiz. |
 | **Content studio** | Paste any textbook paragraph → get a mother-tongue adaptation, extracted vocabulary cards, and auto-generated MCQs whose distractors come from the same word category. Printable for classes with no devices. |
 | **Teacher dashboard** | Mother-tongue comprehension vs Hindi readiness per grade, language mix of the actual room, 8-week engagement, subject mastery, and a ranked "check on these children this week" list. |
 | **Block officer view** | The same picture rolled up across all 14 pilot schools. |
-| **Corpus review** | Per-language coverage, the seed dictionary with a verified/needs-review/missing status on every entry, and the queue of teacher-submitted corrections. |
+| **Corpus review** | Per-language coverage across all 8 targets, an unmet-demand table showing which languages the corpus fails, the dictionary with verified/needs-review/missing status per entry, and the teacher correction queue. |
 | **Offline** | Lexicon, lessons and quiz engine all run in the browser. A service worker caches the shell; attempts and corrections queue in local storage and sync when a signal returns. |
 
 ## Stack
@@ -37,7 +37,7 @@ Bhasha Setu closes those three gaps.
 - **Tailwind CSS v4** with a token-based light/dark design system
 - **Supabase** — email/password auth, Postgres, row-level security
 - **Recharts** for the analytics
-- **Mockaroo** for test data
+- **Mockaroo** for learner/teacher/school/usage test data (it does not, and cannot, generate translations)
 - **Vercel** for deployment
 - Web Speech API for read-aloud and dictation; `next/font` self-hosts Noto Devanagari + Ol Chiki so tribal scripts never render as boxes
 
@@ -100,7 +100,8 @@ works — in demo mode.
 ## Test data (Mockaroo)
 
 ```bash
-npm run data:gen
+npm run data:gen     # regenerate learner/teacher/school/usage records
+npm run eval         # score the translation engine (dev server must be running)
 ```
 
 - **With `MOCKAROO_API_KEY` set** — POSTs the field schemas in `data/mockaroo/*.json` to the
@@ -117,24 +118,81 @@ language distribution. Scores are derived, not random: mother-tongue comprehensi
 Hindi readiness lags and closes with grade — the exact relationship the product exists to fix.
 **No real child's data is in this repository.**
 
+## The corpus — scale, and where it is thin
+
+The corpus is **data, not code**: `data/corpus/*.json`, so a linguist can edit it
+without touching TypeScript.
+
+| | |
+|---|---|
+| Entries | **307** — 238 words + 69 phrases |
+| Languages | 10 (Hindi, English + 8 targets) |
+| Translation directions | Hindi/English → Santali, Ho, Mundari, Kurukh, Khortha, Nagpuri, Bengali, Odia |
+
+Provenance is tracked **per language, per entry**, not per row:
+
+- `verified` — high-confidence form
+- `needs review` — present but unconfirmed by a native speaker
+- `missing` — no attested form; the engine passes the source word through
+  untranslated rather than inventing one
+
+Coverage is deliberately uneven, and the app publishes it:
+
+| Language | Coverage | Verified |
+|---|---|---|
+| Bengali, Odia | 100% | ~100% |
+| Khortha, Nagpuri | 100% | ~93% |
+| Santali | 83% | 64% |
+| Ho, Mundari | 60% | 60% |
+| **Kurukh** | **12%** | 57% |
+
+That last row is the honest one. Kurukh is Dravidian, isolated from the other five,
+and genuinely under-resourced — so the tool answers ~3% of Kurukh requests and says
+so, instead of fabricating words in an endangered language. The **Unmet demand**
+table on `/corpus` turns that into the funding case for native-speaker validation.
+
+## Morphology
+
+A finite corpus covers far more than its entry count because the engine stems
+symmetrically — corpus surfaces and input tokens both — so `trees → tree`,
+`पेड़ों → पेड़`, `running → run`, `किताबें → किताब` all resolve.
+
+Two guardrails keep that from backfiring. Stemming once collapsed `पियो` (drink)
+and `पिता` (father) onto the same stem, and the translator confidently returned
+*father* — a wrong answer is worse than no answer. So a stem must retain at least
+3 units, and candidates are tried longest-first, meaning the least aggressive
+strip that matches wins. Both cases are pinned by assertions in `npm run eval`.
+
+## Measured performance
+
+`npm run eval` scores the engine over 40 realistic classroom sentences:
+
+| Language | High confidence (≥85%) | Mean |
+|---|---|---|
+| Khortha, Nagpuri, Bengali, Odia | 40/40 | 97% |
+| Santali | 38/40 | 92% |
+| Ho, Mundari | 28/40 | 69% |
+| Kurukh | 8/40 | 19% |
+
+It also runs regression assertions (including the `पियो`/`पिता` collision) and
+exits non-zero on failure, so it can gate CI.
+
 ## Honest notes on the translation engine
 
-This matters more than a demo score, so it is stated in the product UI too.
-
-- `src/lib/translate/lexicon.ts` is a **curated seed corpus** of ~135 primary-classroom words
-  and phrases, not a finished dictionary. Every entry carries a `verified` flag; unverified
-  entries render with a "needs review" badge everywhere they appear.
-- Coverage is uneven and shown as such: Santali/Ho/Mundari/Khortha/Nagpuri ~99–100%,
-  **Kurukh ~26%**. Words with no attested form pass through untranslated and the sentence
-  confidence drops accordingly — the tool says "I don't know this" rather than inventing.
-- Teachers can correct any translation in place; corrections enter the review queue in
-  `/corpus`. That loop is the intended path to real coverage.
-- `remoteTranslate()` in `src/lib/translate/engine.ts` is the production adapter for
-  **Bhashini / IndicTrans2**. Set `TRANSLATE_API_URL` and the API route prefers it, falling back
-  to the local lexicon on timeout or error.
-- Read-aloud uses the closest available Indic browser voice; none of the six languages has a
-  native TTS voice. It genuinely helps pre-literate learners, but it is not correct native
-  prosody. A recorded audio pack from native speakers is the right next step.
+- The corpus is authored, not scraped or model-generated. Bengali, Odia, Khortha
+  and Nagpuri entries are reliable; Santali, Ho and Mundari are partial; Kurukh is
+  a stub. This is stated in the product UI, not just here.
+- **Mockaroo cannot produce translations** — it generates random data. It is used
+  for what it is good at: learner, teacher, school and usage records. The usage
+  logs draw their phrases from the real corpus, so the analytics reflect requests
+  the tool could actually receive. Schemas: `data/mockaroo/`.
+- `remoteTranslate()` in `src/lib/translate/engine.ts` is the production adapter
+  for **Bhashini / IndicTrans2**. Set `TRANSLATE_API_URL` and the API route prefers
+  it, falling back to the local corpus on timeout or error.
+- Read-aloud uses the closest available Indic browser voice; none of the six tribal
+  languages has a native TTS voice. It helps pre-literate learners but is not
+  correct native prosody. A recorded audio pack from native speakers is the right
+  next step.
 
 ## Project layout
 

@@ -33,7 +33,10 @@ export interface LogRow {
   source_lang: LangCode;
   target_lang: LangCode;
   source_text: string;
+  output_text: string | null;
   confidence: number;
+  engine: string;
+  offline: boolean;
   created_at: string;
 }
 export const translationLogs = logsRaw as LogRow[];
@@ -147,6 +150,28 @@ export function lessonPopularity() {
     const c = counts.get(l.id) ?? { attempts: 0, total: 0 };
     return { lesson: l, attempts: c.attempts, avgScore: c.attempts ? Math.round(c.total / c.attempts) : 0 };
   }).sort((a, b) => b.attempts - a.attempts);
+}
+
+/** Which languages teachers actually ask for, and how well the corpus serves
+ *  them. This is the signal that tells the department where to fund
+ *  native-speaker validation next. */
+export function translationDemand() {
+  const by = new Map<string, { requests: number; total: number; unmet: number }>();
+  for (const l of translationLogs) {
+    const r = by.get(l.target_lang) ?? { requests: 0, total: 0, unmet: 0 };
+    r.requests++;
+    r.total += l.confidence;
+    if (!l.output_text) r.unmet++;
+    by.set(l.target_lang, r);
+  }
+  return [...by.entries()]
+    .map(([code, r]) => ({
+      code,
+      requests: r.requests,
+      avgConfidence: r.requests ? r.total / r.requests : 0,
+      unmetShare: r.requests ? r.unmet / r.requests : 0,
+    }))
+    .sort((a, b) => b.requests - a.requests);
 }
 
 export function stateRollup() {

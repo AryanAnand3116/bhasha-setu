@@ -49,6 +49,8 @@ const SURNAMES = ["Murmu", "Hembrom", "Soren", "Marandi", "Tudu", "Kisku", "Mund
 
 const TEACHER_FIRST = ["Ramesh", "Sarita", "Alok", "Nutan", "Premchand", "Sabita", "Vinod", "Kalpana", "Ashok", "Meena", "Jagdish", "Renu", "Shyam", "Anjali", "Mohan", "Pushpa", "Naresh", "Geeta", "Sudhir", "Kavita"];
 
+const TARGETS = ["sat", "hoc", "unr", "kru", "khr", "nag", "bn", "or"];
+
 const LESSON_IDS = [
   "ls-jal-jangal", "ls-ginti-1-10", "ls-mera-parivar", "ls-baha-parab",
   "ls-sarir-ke-ang", "ls-akar-aur-rang", "ls-jod-ghatav", "ls-mausam",
@@ -146,24 +148,38 @@ function genProgress(students) {
   return rows;
 }
 
+/**
+ * Usage logs are drawn from the *real* corpus, not from invented strings, so
+ * the analytics reflect phrases the tool can actually be asked for. Mockaroo
+ * randomises who/when/which; it never produces a translation.
+ */
 function genTranslationLogs(m, teachers) {
-  const samples = [
-    ["hi", "पानी पियो"], ["en", "open your book"], ["hi", "बैठ जाओ"],
-    ["en", "what is your name"], ["hi", "पेड़ हरा है"], ["en", "count to ten"],
-    ["hi", "बहुत अच्छा"], ["en", "listen carefully"], ["hi", "सूरज बड़ा है"],
-    ["en", "drink water"], ["hi", "हाथ उठाओ"], ["en", "the bird is small"],
-  ];
+  const phrases = JSON.parse(
+    readFileSync(join(outDir, "corpus", "phrases.json"), "utf8")
+  ).entries;
   const rows = [];
   for (let i = 0; i < m; i++) {
     const t = teachers[i % teachers.length];
-    const [src, text] = pick(samples);
+    const p = pick(phrases);
+    const src = chance(0.7) ? "hi" : "en";
+    const target = chance(0.75) ? t.speaks[0] : pick(TARGETS);
+    // Confidence mirrors the engine's real behaviour: high when the language
+    // has a form for this phrase, low when it does not.
+    const covered = !!p.t[target];
+    const verified = (p.v ?? []).includes(target);
+    const confidence = covered
+      ? Number((verified ? 0.9 + rnd() * 0.1 : 0.7 + rnd() * 0.2).toFixed(2))
+      : Number((rnd() * 0.35).toFixed(2));
     rows.push({
       id: `trl-${String(i + 1).padStart(5, "0")}`,
       user_id: t.id,
       source_lang: src,
-      target_lang: t.speaks[0],
-      source_text: text,
-      confidence: Number((0.45 + rnd() * 0.55).toFixed(2)),
+      target_lang: target,
+      source_text: src === "hi" ? p.hi : p.en,
+      output_text: p.t[target] ?? null,
+      confidence,
+      engine: "lexicon",
+      offline: chance(0.4),
       created_at: isoDaysAgo(int(0, 30)),
     });
   }
@@ -217,7 +233,7 @@ if (useMockaroo) {
 }
 
 const progress = genProgress(students);
-const logs = genTranslationLogs(400, teachers);
+const logs = genTranslationLogs(900, teachers);
 
 const write = (f, d) => {
   writeFileSync(join(outDir, f), JSON.stringify(d, null, 2));

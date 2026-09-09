@@ -1,0 +1,2444 @@
+{
+  "_meta": {
+    "part": "core vocabulary",
+    "note": "Authored corpus. `v` lists the language codes whose form is high-confidence. A language present in `t` but absent from `v` renders as 'needs review' in the app. A language absent from `t` has NO attested form and the engine passes the source word through untranslated rather than inventing one.",
+    "columns": [
+      "id",
+      "cat",
+      "en",
+      "hi",
+      "t",
+      "v"
+    ]
+  },
+  "entries": [
+    {
+      "id": "w001",
+      "cat": "nature",
+      "en": "water",
+      "hi": "पानी",
+      "t": {
+        "sat": "dak",
+        "hoc": "da",
+        "unr": "da",
+        "kru": "ammu",
+        "khr": "पानी",
+        "nag": "पानी",
+        "bn": "জল",
+        "or": "ପାଣି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w002",
+      "cat": "nature",
+      "en": "fire",
+      "hi": "आग",
+      "t": {
+        "sat": "sengel",
+        "hoc": "sengel",
+        "unr": "sengel",
+        "kru": "cicc",
+        "khr": "आइग",
+        "nag": "आइग",
+        "bn": "আগুন",
+        "or": "ନିଆଁ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w003",
+      "cat": "nature",
+      "en": "air",
+      "hi": "हवा",
+      "t": {
+        "sat": "hoe",
+        "hoc": "hoyo",
+        "unr": "hoyo",
+        "khr": "हवा",
+        "nag": "हवा",
+        "bn": "বাতাস",
+        "or": "ପବନ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w004",
+      "cat": "nature",
+      "en": "sun",
+      "hi": "सूरज",
+      "t": {
+        "sat": "singi",
+        "hoc": "singi",
+        "unr": "singi",
+        "kru": "biri",
+        "khr": "सुरुज",
+        "nag": "सुरुज",
+        "bn": "সূর্য",
+        "or": "ସୂର୍ଯ୍ୟ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w005",
+      "cat": "nature",
+      "en": "moon",
+      "hi": "चाँद",
+      "t": {
+        "sat": "cando",
+        "hoc": "chandu",
+        "unr": "chandu",
+        "kru": "chando",
+        "khr": "चान",
+        "nag": "चान",
+        "bn": "চাঁদ",
+        "or": "ଚନ୍ଦ୍ର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w006",
+      "cat": "nature",
+      "en": "star",
+      "hi": "तारा",
+      "t": {
+        "sat": "ipil",
+        "hoc": "ipil",
+        "unr": "ipil",
+        "khr": "तारा",
+        "nag": "तारा",
+        "bn": "তারা",
+        "or": "ତାରା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w007",
+      "cat": "nature",
+      "en": "sky",
+      "hi": "आसमान",
+      "t": {
+        "sat": "sirma",
+        "hoc": "sirma",
+        "unr": "sirma",
+        "khr": "अकास",
+        "nag": "अकास",
+        "bn": "আকাশ",
+        "or": "ଆକାଶ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w008",
+      "cat": "nature",
+      "en": "cloud",
+      "hi": "बादल",
+      "t": {
+        "sat": "rimil",
+        "hoc": "rimil",
+        "unr": "rimil",
+        "khr": "बादर",
+        "nag": "बादर",
+        "bn": "মেঘ",
+        "or": "ମେଘ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w009",
+      "cat": "nature",
+      "en": "rain",
+      "hi": "बारिश",
+      "t": {
+        "sat": "dak gama",
+        "hoc": "gama",
+        "unr": "gama",
+        "khr": "बरखा",
+        "nag": "बरखा",
+        "bn": "বৃষ্টি",
+        "or": "ବର୍ଷା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w010",
+      "cat": "nature",
+      "en": "wind",
+      "hi": "हवा",
+      "t": {
+        "sat": "hoe",
+        "hoc": "hoyo",
+        "unr": "hoyo",
+        "khr": "हवा",
+        "nag": "हवा",
+        "bn": "বাতাস",
+        "or": "ପବନ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w011",
+      "cat": "nature",
+      "en": "tree",
+      "hi": "पेड़",
+      "t": {
+        "sat": "daru",
+        "hoc": "daru",
+        "unr": "daru",
+        "kru": "mann",
+        "khr": "गाछ",
+        "nag": "गाछ",
+        "bn": "গাছ",
+        "or": "ଗଛ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w012",
+      "cat": "nature",
+      "en": "forest",
+      "hi": "जंगल",
+      "t": {
+        "sat": "bir",
+        "hoc": "bir",
+        "unr": "bir",
+        "khr": "जंगल",
+        "nag": "जंगल",
+        "bn": "জঙ্গল",
+        "or": "ଜଙ୍ଗଲ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w013",
+      "cat": "nature",
+      "en": "flower",
+      "hi": "फूल",
+      "t": {
+        "sat": "baha",
+        "hoc": "baha",
+        "unr": "baha",
+        "khr": "फूल",
+        "nag": "फूल",
+        "bn": "ফুল",
+        "or": "ଫୁଲ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w014",
+      "cat": "nature",
+      "en": "leaf",
+      "hi": "पत्ता",
+      "t": {
+        "sat": "sakam",
+        "hoc": "sakam",
+        "unr": "sakam",
+        "khr": "पात",
+        "nag": "पात",
+        "bn": "পাতা",
+        "or": "ପତ୍ର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w015",
+      "cat": "nature",
+      "en": "fruit",
+      "hi": "फल",
+      "t": {
+        "sat": "jo",
+        "hoc": "jo",
+        "unr": "jo",
+        "khr": "फल",
+        "nag": "फल",
+        "bn": "ফল",
+        "or": "ଫଳ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w016",
+      "cat": "nature",
+      "en": "seed",
+      "hi": "बीज",
+      "t": {
+        "sat": "jhang",
+        "hoc": "jang",
+        "unr": "jang",
+        "khr": "बीया",
+        "nag": "बीया",
+        "bn": "বীজ",
+        "or": "ବିହନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w017",
+      "cat": "nature",
+      "en": "root",
+      "hi": "जड़",
+      "t": {
+        "sat": "rehed",
+        "hoc": "rehed",
+        "unr": "rehed",
+        "khr": "जड़",
+        "nag": "जड़",
+        "bn": "শিকড়",
+        "or": "ମୂଳ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w018",
+      "cat": "nature",
+      "en": "soil",
+      "hi": "मिट्टी",
+      "t": {
+        "sat": "hasa",
+        "hoc": "hasa",
+        "unr": "hasa",
+        "khr": "माटी",
+        "nag": "माटी",
+        "bn": "মাটি",
+        "or": "ମାଟି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w019",
+      "cat": "nature",
+      "en": "stone",
+      "hi": "पत्थर",
+      "t": {
+        "sat": "dhiri",
+        "hoc": "diri",
+        "unr": "diri",
+        "khr": "पाथर",
+        "nag": "पाथर",
+        "bn": "পাথর",
+        "or": "ପଥର"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w020",
+      "cat": "nature",
+      "en": "river",
+      "hi": "नदी",
+      "t": {
+        "sat": "gada",
+        "hoc": "gada",
+        "unr": "gada",
+        "khr": "नदी",
+        "nag": "नदी",
+        "bn": "নদী",
+        "or": "ନଦୀ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w021",
+      "cat": "nature",
+      "en": "hill",
+      "hi": "पहाड़",
+      "t": {
+        "sat": "buru",
+        "hoc": "buru",
+        "unr": "buru",
+        "khr": "पहाड़",
+        "nag": "पहाड़",
+        "bn": "পাহাড়",
+        "or": "ପାହାଡ଼"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w022",
+      "cat": "nature",
+      "en": "field",
+      "hi": "खेत",
+      "t": {
+        "sat": "piri",
+        "hoc": "piri",
+        "unr": "piri",
+        "khr": "खेत",
+        "nag": "खेत",
+        "bn": "ক্ষেত",
+        "or": "କ୍ଷେତ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w023",
+      "cat": "nature",
+      "en": "pond",
+      "hi": "तालाब",
+      "t": {
+        "sat": "bandh",
+        "khr": "तालाब",
+        "nag": "तालाब",
+        "bn": "পুকুর",
+        "or": "ପୋଖରୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w024",
+      "cat": "nature",
+      "en": "well",
+      "hi": "कुआँ",
+      "t": {
+        "khr": "कुआँ",
+        "nag": "कुआँ",
+        "bn": "কুয়ো",
+        "or": "କୂଅ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w025",
+      "cat": "nature",
+      "en": "road",
+      "hi": "सड़क",
+      "t": {
+        "sat": "hor",
+        "hoc": "hora",
+        "unr": "hora",
+        "khr": "सड़क",
+        "nag": "सड़क",
+        "bn": "রাস্তা",
+        "or": "ରାସ୍ତା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w026",
+      "cat": "animal",
+      "en": "dog",
+      "hi": "कुत्ता",
+      "t": {
+        "sat": "seta",
+        "hoc": "seta",
+        "unr": "seta",
+        "kru": "alla",
+        "khr": "कुकुर",
+        "nag": "कुकुर",
+        "bn": "কুকুর",
+        "or": "କୁକୁର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w027",
+      "cat": "animal",
+      "en": "cat",
+      "hi": "बिल्ली",
+      "t": {
+        "sat": "pusi",
+        "hoc": "pusi",
+        "unr": "pusi",
+        "khr": "बिलाई",
+        "nag": "बिलाई",
+        "bn": "বিড়াল",
+        "or": "ବିଲେଇ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w028",
+      "cat": "animal",
+      "en": "cow",
+      "hi": "गाय",
+      "t": {
+        "sat": "gai",
+        "hoc": "uri",
+        "unr": "uri",
+        "khr": "गाय",
+        "nag": "गाय",
+        "bn": "গরু",
+        "or": "ଗାଈ"
+      },
+      "v": [
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w029",
+      "cat": "animal",
+      "en": "goat",
+      "hi": "बकरी",
+      "t": {
+        "sat": "merom",
+        "hoc": "merom",
+        "unr": "merom",
+        "khr": "छगरी",
+        "nag": "छगरी",
+        "bn": "ছাগল",
+        "or": "ଛେଳି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w030",
+      "cat": "animal",
+      "en": "hen",
+      "hi": "मुर्गी",
+      "t": {
+        "sat": "sim",
+        "hoc": "sim",
+        "unr": "sim",
+        "khr": "मुरगी",
+        "nag": "मुरगी",
+        "bn": "মুরগি",
+        "or": "କୁକୁଡ଼ା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w031",
+      "cat": "animal",
+      "en": "bird",
+      "hi": "चिड़िया",
+      "t": {
+        "sat": "cere",
+        "hoc": "ore",
+        "unr": "ore",
+        "khr": "चिरई",
+        "nag": "चिरई",
+        "bn": "পাখি",
+        "or": "ପକ୍ଷୀ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w032",
+      "cat": "animal",
+      "en": "fish",
+      "hi": "मछली",
+      "t": {
+        "sat": "hako",
+        "hoc": "hai",
+        "unr": "hai",
+        "khr": "मछरी",
+        "nag": "मछरी",
+        "bn": "মাছ",
+        "or": "ମାଛ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w033",
+      "cat": "animal",
+      "en": "elephant",
+      "hi": "हाथी",
+      "t": {
+        "sat": "hati",
+        "hoc": "hati",
+        "unr": "hati",
+        "khr": "हाथी",
+        "nag": "हाथी",
+        "bn": "হাতি",
+        "or": "ହାତୀ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w034",
+      "cat": "animal",
+      "en": "tiger",
+      "hi": "बाघ",
+      "t": {
+        "sat": "tarup",
+        "hoc": "kula",
+        "unr": "kula",
+        "khr": "बाघ",
+        "nag": "बाघ",
+        "bn": "বাঘ",
+        "or": "ବାଘ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w035",
+      "cat": "animal",
+      "en": "snake",
+      "hi": "साँप",
+      "t": {
+        "sat": "bing",
+        "hoc": "bing",
+        "unr": "bing",
+        "khr": "साँप",
+        "nag": "साँप",
+        "bn": "সাপ",
+        "or": "ସାପ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w036",
+      "cat": "animal",
+      "en": "buffalo",
+      "hi": "भैंस",
+      "t": {
+        "sat": "kada",
+        "hoc": "kada",
+        "unr": "kada",
+        "khr": "भैंस",
+        "nag": "भैंस",
+        "bn": "মহিষ",
+        "or": "ମଇଁଷି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w037",
+      "cat": "animal",
+      "en": "monkey",
+      "hi": "बंदर",
+      "t": {
+        "sat": "bandar",
+        "khr": "बानर",
+        "nag": "बानर",
+        "bn": "বানর",
+        "or": "ମାଙ୍କଡ଼"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w038",
+      "cat": "animal",
+      "en": "ant",
+      "hi": "चींटी",
+      "t": {
+        "sat": "mucu",
+        "khr": "चींटी",
+        "nag": "चींटी",
+        "bn": "পিঁপড়া",
+        "or": "ପିମ୍ପୁଡ଼ି"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w039",
+      "cat": "family",
+      "en": "mother",
+      "hi": "माँ",
+      "t": {
+        "sat": "ayo",
+        "hoc": "enga",
+        "unr": "enga",
+        "kru": "ayo",
+        "khr": "माय",
+        "nag": "माय",
+        "bn": "মা",
+        "or": "ମା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w040",
+      "cat": "family",
+      "en": "father",
+      "hi": "पिता",
+      "t": {
+        "sat": "apa",
+        "hoc": "apu",
+        "unr": "apu",
+        "kru": "abba",
+        "khr": "बाप",
+        "nag": "बाप",
+        "bn": "বাবা",
+        "or": "ବାପା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w041",
+      "cat": "family",
+      "en": "brother",
+      "hi": "भाई",
+      "t": {
+        "sat": "boeha",
+        "hoc": "boeha",
+        "unr": "boeha",
+        "khr": "भाय",
+        "nag": "भाय",
+        "bn": "ভাই",
+        "or": "ଭାଇ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w042",
+      "cat": "family",
+      "en": "sister",
+      "hi": "बहन",
+      "t": {
+        "sat": "misi",
+        "hoc": "misi",
+        "unr": "misi",
+        "khr": "बहिन",
+        "nag": "बहिन",
+        "bn": "বোন",
+        "or": "ଭଉଣୀ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w043",
+      "cat": "family",
+      "en": "child",
+      "hi": "बच्चा",
+      "t": {
+        "sat": "gidra",
+        "hoc": "hon",
+        "unr": "hon",
+        "khr": "छउवा",
+        "nag": "छउवा",
+        "bn": "শিশু",
+        "or": "ପିଲା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w044",
+      "cat": "family",
+      "en": "boy",
+      "hi": "लड़का",
+      "t": {
+        "sat": "kora",
+        "hoc": "koa",
+        "unr": "koa",
+        "khr": "छउवा",
+        "nag": "लइका",
+        "bn": "ছেলে",
+        "or": "ପୁଅ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w045",
+      "cat": "family",
+      "en": "girl",
+      "hi": "लड़की",
+      "t": {
+        "sat": "kuri",
+        "hoc": "kui",
+        "unr": "kui",
+        "khr": "छउड़ी",
+        "nag": "लइकी",
+        "bn": "মেয়ে",
+        "or": "ଝିଅ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w046",
+      "cat": "family",
+      "en": "friend",
+      "hi": "दोस्त",
+      "t": {
+        "sat": "gate",
+        "hoc": "gati",
+        "unr": "gati",
+        "khr": "संगी",
+        "nag": "संगी",
+        "bn": "বন্ধু",
+        "or": "ସାଙ୍ଗ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w047",
+      "cat": "family",
+      "en": "village",
+      "hi": "गाँव",
+      "t": {
+        "sat": "ato",
+        "hoc": "hatu",
+        "unr": "hatu",
+        "kru": "barhi",
+        "khr": "गाँव",
+        "nag": "गाँव",
+        "bn": "গ্রাম",
+        "or": "ଗାଁ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w048",
+      "cat": "family",
+      "en": "house",
+      "hi": "घर",
+      "t": {
+        "sat": "orak",
+        "hoc": "oa",
+        "unr": "ora",
+        "kru": "erpa",
+        "khr": "घर",
+        "nag": "घर",
+        "bn": "বাড়ি",
+        "or": "ଘର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w049",
+      "cat": "family",
+      "en": "family",
+      "hi": "परिवार",
+      "t": {
+        "khr": "परिवार",
+        "nag": "परिवार",
+        "bn": "পরিবার",
+        "or": "ପରିବାର"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w050",
+      "cat": "family",
+      "en": "grandmother",
+      "hi": "दादी",
+      "t": {
+        "sat": "jiwi",
+        "khr": "आजी",
+        "nag": "आजी",
+        "bn": "ঠাকুরমা",
+        "or": "ଆଈ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w051",
+      "cat": "family",
+      "en": "grandfather",
+      "hi": "दादा",
+      "t": {
+        "sat": "jawae",
+        "khr": "आजा",
+        "nag": "आजा",
+        "bn": "ঠাকুরদা",
+        "or": "ଅଜା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w052",
+      "cat": "body",
+      "en": "body",
+      "hi": "शरीर",
+      "t": {
+        "sat": "hormo",
+        "hoc": "hormo",
+        "unr": "hormo",
+        "khr": "देह",
+        "nag": "देह",
+        "bn": "শরীর",
+        "or": "ଶରୀର"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w053",
+      "cat": "body",
+      "en": "head",
+      "hi": "सिर",
+      "t": {
+        "sat": "bohok",
+        "hoc": "bo",
+        "unr": "bo",
+        "khr": "मूड़",
+        "nag": "मूड़",
+        "bn": "মাথা",
+        "or": "ମୁଣ୍ଡ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w054",
+      "cat": "body",
+      "en": "hair",
+      "hi": "बाल",
+      "t": {
+        "sat": "up",
+        "hoc": "ub",
+        "unr": "ub",
+        "khr": "बाल",
+        "nag": "बाल",
+        "bn": "চুল",
+        "or": "ବାଳ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w055",
+      "cat": "body",
+      "en": "eye",
+      "hi": "आँख",
+      "t": {
+        "sat": "met",
+        "hoc": "med",
+        "unr": "med",
+        "kru": "khan",
+        "khr": "आँख",
+        "nag": "आँख",
+        "bn": "চোখ",
+        "or": "ଆଖି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w056",
+      "cat": "body",
+      "en": "ear",
+      "hi": "कान",
+      "t": {
+        "sat": "lutur",
+        "hoc": "lutur",
+        "unr": "lutur",
+        "khr": "कान",
+        "nag": "कान",
+        "bn": "কান",
+        "or": "କାନ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w057",
+      "cat": "body",
+      "en": "nose",
+      "hi": "नाक",
+      "t": {
+        "sat": "mu",
+        "hoc": "mu",
+        "unr": "mu",
+        "khr": "नाक",
+        "nag": "नाक",
+        "bn": "নাক",
+        "or": "ନାକ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w058",
+      "cat": "body",
+      "en": "mouth",
+      "hi": "मुँह",
+      "t": {
+        "sat": "moca",
+        "hoc": "moca",
+        "unr": "moca",
+        "khr": "मुँह",
+        "nag": "मुँह",
+        "bn": "মুখ",
+        "or": "ମୁହଁ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w059",
+      "cat": "body",
+      "en": "tooth",
+      "hi": "दाँत",
+      "t": {
+        "sat": "data",
+        "hoc": "data",
+        "unr": "data",
+        "khr": "दाँत",
+        "nag": "दाँत",
+        "bn": "দাঁত",
+        "or": "ଦାନ୍ତ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w060",
+      "cat": "body",
+      "en": "hand",
+      "hi": "हाथ",
+      "t": {
+        "sat": "ti",
+        "hoc": "ti",
+        "unr": "ti",
+        "kru": "khekhel",
+        "khr": "हाथ",
+        "nag": "हाथ",
+        "bn": "হাত",
+        "or": "ହାତ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w061",
+      "cat": "body",
+      "en": "finger",
+      "hi": "उँगली",
+      "t": {
+        "sat": "katub",
+        "hoc": "katub",
+        "unr": "katub",
+        "khr": "अँगुरी",
+        "nag": "अँगुरी",
+        "bn": "আঙুল",
+        "or": "ଆଙ୍ଗୁଠି"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w062",
+      "cat": "body",
+      "en": "leg",
+      "hi": "पैर",
+      "t": {
+        "sat": "janga",
+        "hoc": "kata",
+        "unr": "kata",
+        "khr": "गोड़",
+        "nag": "गोड़",
+        "bn": "পা",
+        "or": "ଗୋଡ଼"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w063",
+      "cat": "body",
+      "en": "stomach",
+      "hi": "पेट",
+      "t": {
+        "sat": "lai",
+        "hoc": "lai",
+        "unr": "lai",
+        "khr": "पेट",
+        "nag": "पेट",
+        "bn": "পেট",
+        "or": "ପେଟ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w064",
+      "cat": "body",
+      "en": "heart",
+      "hi": "दिल",
+      "t": {
+        "sat": "jiwi",
+        "khr": "मन",
+        "nag": "मन",
+        "bn": "হৃদয়",
+        "or": "ହୃଦୟ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w065",
+      "cat": "body",
+      "en": "blood",
+      "hi": "खून",
+      "t": {
+        "sat": "mayam",
+        "hoc": "mayom",
+        "unr": "mayom",
+        "khr": "खून",
+        "nag": "खून",
+        "bn": "রক্ত",
+        "or": "ରକ୍ତ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w066",
+      "cat": "food",
+      "en": "food",
+      "hi": "भोजन",
+      "t": {
+        "sat": "jomak",
+        "hoc": "jomjom",
+        "unr": "jomjom",
+        "khr": "खाना",
+        "nag": "खाना",
+        "bn": "খাবার",
+        "or": "ଖାଦ୍ୟ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w067",
+      "cat": "food",
+      "en": "rice",
+      "hi": "चावल",
+      "t": {
+        "sat": "caole",
+        "hoc": "caole",
+        "unr": "caole",
+        "khr": "चाउर",
+        "nag": "चाउर",
+        "bn": "চাল",
+        "or": "ଚାଉଳ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w068",
+      "cat": "food",
+      "en": "bread",
+      "hi": "रोटी",
+      "t": {
+        "sat": "roti",
+        "khr": "रोटी",
+        "nag": "रोटी",
+        "bn": "রুটি",
+        "or": "ରୁଟି"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w069",
+      "cat": "food",
+      "en": "milk",
+      "hi": "दूध",
+      "t": {
+        "sat": "toa",
+        "hoc": "toa",
+        "unr": "toa",
+        "khr": "दूध",
+        "nag": "दूध",
+        "bn": "দুধ",
+        "or": "ଦୁଧ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w070",
+      "cat": "food",
+      "en": "salt",
+      "hi": "नमक",
+      "t": {
+        "sat": "bulung",
+        "hoc": "bulung",
+        "unr": "bulung",
+        "khr": "नून",
+        "nag": "नून",
+        "bn": "নুন",
+        "or": "ଲୁଣ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w071",
+      "cat": "food",
+      "en": "oil",
+      "hi": "तेल",
+      "t": {
+        "sat": "sunum",
+        "hoc": "sunum",
+        "unr": "sunum",
+        "khr": "तेल",
+        "nag": "तेल",
+        "bn": "তেল",
+        "or": "ତେଲ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w072",
+      "cat": "food",
+      "en": "vegetable",
+      "hi": "सब्ज़ी",
+      "t": {
+        "sat": "utu",
+        "hoc": "utu",
+        "unr": "utu",
+        "khr": "तरकारी",
+        "nag": "तरकारी",
+        "bn": "সবজি",
+        "or": "ପନିପରିବା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w073",
+      "cat": "food",
+      "en": "mango",
+      "hi": "आम",
+      "t": {
+        "sat": "ul",
+        "hoc": "uli",
+        "unr": "uli",
+        "khr": "आम",
+        "nag": "आम",
+        "bn": "আম",
+        "or": "ଆମ୍ବ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w074",
+      "cat": "food",
+      "en": "banana",
+      "hi": "केला",
+      "t": {
+        "sat": "kadhli",
+        "khr": "केला",
+        "nag": "केला",
+        "bn": "কলা",
+        "or": "କଦଳୀ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w075",
+      "cat": "food",
+      "en": "egg",
+      "hi": "अंडा",
+      "t": {
+        "sat": "bili",
+        "hoc": "bili",
+        "unr": "bili",
+        "khr": "अंडा",
+        "nag": "अंडा",
+        "bn": "ডিম",
+        "or": "ଅଣ୍ଡା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w076",
+      "cat": "food",
+      "en": "sugar",
+      "hi": "चीनी",
+      "t": {
+        "khr": "चीनी",
+        "nag": "चीनी",
+        "bn": "চিনি",
+        "or": "ଚିନି"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w077",
+      "cat": "food",
+      "en": "tea",
+      "hi": "चाय",
+      "t": {
+        "sat": "cah",
+        "khr": "चाह",
+        "nag": "चाह",
+        "bn": "চা",
+        "or": "ଚା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w078",
+      "cat": "number",
+      "en": "one",
+      "hi": "एक",
+      "t": {
+        "sat": "mit",
+        "hoc": "miad",
+        "unr": "miyad",
+        "kru": "ort",
+        "khr": "एक",
+        "nag": "एक",
+        "bn": "এক",
+        "or": "ଏକ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w079",
+      "cat": "number",
+      "en": "two",
+      "hi": "दो",
+      "t": {
+        "sat": "bar",
+        "hoc": "bariya",
+        "unr": "baria",
+        "kru": "end",
+        "khr": "दू",
+        "nag": "दू",
+        "bn": "দুই",
+        "or": "ଦୁଇ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w080",
+      "cat": "number",
+      "en": "three",
+      "hi": "तीन",
+      "t": {
+        "sat": "pe",
+        "hoc": "apiya",
+        "unr": "apia",
+        "kru": "mund",
+        "khr": "तीन",
+        "nag": "तीन",
+        "bn": "তিন",
+        "or": "ତିନି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w081",
+      "cat": "number",
+      "en": "four",
+      "hi": "चार",
+      "t": {
+        "sat": "pon",
+        "hoc": "upuniya",
+        "unr": "upunia",
+        "kru": "nakh",
+        "khr": "चार",
+        "nag": "चार",
+        "bn": "চার",
+        "or": "ଚାରି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "kru",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w082",
+      "cat": "number",
+      "en": "five",
+      "hi": "पाँच",
+      "t": {
+        "sat": "more",
+        "hoc": "moreya",
+        "unr": "morea",
+        "kru": "pance",
+        "khr": "पाँच",
+        "nag": "पाँच",
+        "bn": "পাঁচ",
+        "or": "ପାଞ୍ଚ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w083",
+      "cat": "number",
+      "en": "six",
+      "hi": "छह",
+      "t": {
+        "sat": "turui",
+        "hoc": "turui",
+        "unr": "turia",
+        "khr": "छो",
+        "nag": "छो",
+        "bn": "ছয়",
+        "or": "ଛଅ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w084",
+      "cat": "number",
+      "en": "seven",
+      "hi": "सात",
+      "t": {
+        "sat": "eae",
+        "hoc": "eae",
+        "unr": "eae",
+        "khr": "सात",
+        "nag": "सात",
+        "bn": "সাত",
+        "or": "ସାତ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w085",
+      "cat": "number",
+      "en": "eight",
+      "hi": "आठ",
+      "t": {
+        "sat": "iral",
+        "hoc": "iral",
+        "unr": "iralia",
+        "khr": "आठ",
+        "nag": "आठ",
+        "bn": "আট",
+        "or": "ଆଠ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w086",
+      "cat": "number",
+      "en": "nine",
+      "hi": "नौ",
+      "t": {
+        "sat": "are",
+        "hoc": "are",
+        "unr": "area",
+        "khr": "नौ",
+        "nag": "नौ",
+        "bn": "নয়",
+        "or": "ନଅ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w087",
+      "cat": "number",
+      "en": "ten",
+      "hi": "दस",
+      "t": {
+        "sat": "gel",
+        "hoc": "gelea",
+        "unr": "gelea",
+        "khr": "दस",
+        "nag": "दस",
+        "bn": "দশ",
+        "or": "ଦଶ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w088",
+      "cat": "number",
+      "en": "hundred",
+      "hi": "सौ",
+      "t": {
+        "sat": "sae",
+        "khr": "सौ",
+        "nag": "सौ",
+        "bn": "একশো",
+        "or": "ଶହେ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w089",
+      "cat": "number",
+      "en": "half",
+      "hi": "आधा",
+      "t": {
+        "sat": "tala",
+        "khr": "आधा",
+        "nag": "आधा",
+        "bn": "অর্ধেক",
+        "or": "ଅଧା"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w090",
+      "cat": "color",
+      "en": "red",
+      "hi": "लाल",
+      "t": {
+        "sat": "arak",
+        "hoc": "arag",
+        "unr": "arag",
+        "khr": "लाल",
+        "nag": "लाल",
+        "bn": "লাল",
+        "or": "ଲାଲ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w091",
+      "cat": "color",
+      "en": "white",
+      "hi": "सफ़ेद",
+      "t": {
+        "sat": "pund",
+        "hoc": "pundi",
+        "unr": "pundi",
+        "khr": "उजर",
+        "nag": "उजर",
+        "bn": "সাদা",
+        "or": "ଧଳା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w092",
+      "cat": "color",
+      "en": "black",
+      "hi": "काला",
+      "t": {
+        "sat": "hende",
+        "hoc": "hende",
+        "unr": "hende",
+        "khr": "करिया",
+        "nag": "करिया",
+        "bn": "কালো",
+        "or": "କଳା"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w093",
+      "cat": "color",
+      "en": "green",
+      "hi": "हरा",
+      "t": {
+        "sat": "hariar",
+        "hoc": "hariar",
+        "unr": "hariar",
+        "khr": "हरियर",
+        "nag": "हरियर",
+        "bn": "সবুজ",
+        "or": "ସବୁଜ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w094",
+      "cat": "color",
+      "en": "yellow",
+      "hi": "पीला",
+      "t": {
+        "sat": "sasang",
+        "hoc": "sasang",
+        "unr": "sasang",
+        "khr": "पीयर",
+        "nag": "पीयर",
+        "bn": "হলুদ",
+        "or": "ହଳଦିଆ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w095",
+      "cat": "color",
+      "en": "blue",
+      "hi": "नीला",
+      "t": {
+        "khr": "नीला",
+        "nag": "नीला",
+        "bn": "নীল",
+        "or": "ନୀଳ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w096",
+      "cat": "time",
+      "en": "day",
+      "hi": "दिन",
+      "t": {
+        "sat": "maha",
+        "hoc": "maha",
+        "unr": "maha",
+        "khr": "दिन",
+        "nag": "दिन",
+        "bn": "দিন",
+        "or": "ଦିନ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w097",
+      "cat": "time",
+      "en": "night",
+      "hi": "रात",
+      "t": {
+        "sat": "nyida",
+        "hoc": "nida",
+        "unr": "nida",
+        "khr": "रात",
+        "nag": "रात",
+        "bn": "রাত",
+        "or": "ରାତି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w098",
+      "cat": "time",
+      "en": "morning",
+      "hi": "सुबह",
+      "t": {
+        "sat": "setak",
+        "hoc": "setak",
+        "unr": "setak",
+        "khr": "भोर",
+        "nag": "भोर",
+        "bn": "সকাল",
+        "or": "ସକାଳ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w099",
+      "cat": "time",
+      "en": "evening",
+      "hi": "शाम",
+      "t": {
+        "sat": "ayub",
+        "hoc": "ayub",
+        "unr": "ayub",
+        "khr": "साँझ",
+        "nag": "साँझ",
+        "bn": "সন্ধ্যা",
+        "or": "ସନ୍ଧ୍ୟା"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w100",
+      "cat": "time",
+      "en": "today",
+      "hi": "आज",
+      "t": {
+        "sat": "tehen",
+        "hoc": "tising",
+        "unr": "tising",
+        "khr": "आइज",
+        "nag": "आइज",
+        "bn": "আজ",
+        "or": "ଆଜି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w101",
+      "cat": "time",
+      "en": "tomorrow",
+      "hi": "कल",
+      "t": {
+        "sat": "gapa",
+        "hoc": "gapa",
+        "unr": "gapa",
+        "khr": "काल",
+        "nag": "काल",
+        "bn": "আগামীকাল",
+        "or": "କାଲି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w102",
+      "cat": "time",
+      "en": "yesterday",
+      "hi": "बीता कल",
+      "t": {
+        "sat": "hola",
+        "hoc": "hola",
+        "unr": "hola",
+        "khr": "काइल",
+        "nag": "काइल",
+        "bn": "গতকাল",
+        "or": "ଗତକାଲି"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w103",
+      "cat": "time",
+      "en": "week",
+      "hi": "सप्ताह",
+      "t": {
+        "khr": "हप्ता",
+        "nag": "हप्ता",
+        "bn": "সপ্তাহ",
+        "or": "ସପ୍ତାହ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w104",
+      "cat": "time",
+      "en": "month",
+      "hi": "महीना",
+      "t": {
+        "sat": "cando",
+        "khr": "महीना",
+        "nag": "महीना",
+        "bn": "মাস",
+        "or": "ମାସ"
+      },
+      "v": [
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w105",
+      "cat": "time",
+      "en": "year",
+      "hi": "साल",
+      "t": {
+        "sat": "serma",
+        "hoc": "serma",
+        "unr": "serma",
+        "khr": "साल",
+        "nag": "साल",
+        "bn": "বছর",
+        "or": "ବର୍ଷ"
+      },
+      "v": [
+        "sat",
+        "hoc",
+        "unr",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w106",
+      "cat": "time",
+      "en": "now",
+      "hi": "अभी",
+      "t": {
+        "sat": "nitok",
+        "hoc": "nahak",
+        "unr": "nahak",
+        "khr": "अभी",
+        "nag": "अभी",
+        "bn": "এখন",
+        "or": "ଏବେ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    },
+    {
+      "id": "w107",
+      "cat": "time",
+      "en": "time",
+      "hi": "समय",
+      "t": {
+        "sat": "okto",
+        "khr": "समय",
+        "nag": "समय",
+        "bn": "সময়",
+        "or": "ସମୟ"
+      },
+      "v": [
+        "sat",
+        "khr",
+        "nag",
+        "bn",
+        "or"
+      ]
+    }
+  ]
+}

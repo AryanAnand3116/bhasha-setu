@@ -6,6 +6,7 @@ import {
 import { Badge, Button, Card } from "@/components/ui";
 import { LANGUAGES, VERNACULARS } from "@/lib/languages";
 import { stateRollup } from "@/lib/demo/data";
+import { corpusTotals } from "@/lib/translate/engine";
 
 const FEATURES = [
   {
@@ -48,6 +49,7 @@ const FEATURES = [
 
 export default function Landing() {
   const roll = stateRollup();
+  const corpus = corpusTotals();
 
   return (
     <div className="min-h-dvh">
@@ -104,7 +106,7 @@ export default function Landing() {
         <div className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {[
             { k: `${VERNACULARS.length}`, v: "mother tongues supported" },
-            { k: roll.totalStudents.toString(), v: "learners in the pilot dataset" },
+            { k: `${corpus.total}`, v: `corpus entries — ${corpus.words} words, ${corpus.phrases} phrases` },
             { k: `${roll.avgGap} pts`, v: "average mother-tongue → Hindi gap" },
             { k: `${roll.offlineSchools}/${roll.totalSchools}`, v: "schools without reliable internet" },
           ].map((s) => (
@@ -200,11 +202,13 @@ export default function Landing() {
                   language distributions — no real child&apos;s record is in this build.
                 </li>
                 <li>
-                  <strong className="text-[var(--text)]">Needs experts:</strong> the offline lexicon is a
-                  curated seed corpus. Unverified entries are labelled in the UI and the in-app
-                  correction queue is how native speakers would grow it. Production translation is meant
-                  to run on Bhashini / IndicTrans2 — the adapter is wired and falls back to the local
-                  engine.
+                  <strong className="text-[var(--text)]">Uneven, and shown as such:</strong> the corpus
+                  covers Khortha, Nagpuri, Bengali and Odia well, Santali and Ho partially, and Kurukh
+                  barely. Every entry is tagged verified, needs-review, or missing per language, and the
+                  Corpus page publishes the gaps rather than hiding them. A word with no attested form
+                  is passed through untranslated — the tool will not invent vocabulary in an endangered
+                  language. Production translation is meant to run on Bhashini / IndicTrans2; the adapter
+                  is wired and falls back to this engine.
                 </li>
               </ul>
             </div>

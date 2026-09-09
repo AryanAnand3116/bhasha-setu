@@ -1,14 +1,21 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { CheckCheck, CloudUpload, Inbox, Search, Trash2 } from "lucide-react";
+import { CheckCheck, CloudUpload, Inbox, Search, Trash2, TrendingUp } from "lucide-react";
 import { Badge, Button, Card, CardHeader, Empty, Input, Meter, Select } from "@/components/ui";
 import { VERNACULARS, LANG_MAP } from "@/lib/languages";
-import { LEXICON, type VernCode } from "@/lib/translate/lexicon";
+import { LEXICON, TARGET_CODES, statusOf, type VernCode } from "@/lib/translate/lexicon";
 import { corpusStats } from "@/lib/translate/engine";
 import { getCorrections, removeCorrection, type Correction } from "@/lib/corpus-store";
 
-export function Corpus({ canReview }: { canReview: boolean }) {
+export interface Demand {
+  code: string;
+  requests: number;
+  avgConfidence: number;
+  unmetShare: number;
+}
+
+export function Corpus({ canReview, demand = [] }: { canReview: boolean; demand?: Demand[] }) {
   const [lang, setLang] = useState<VernCode>("sat");
   const [q, setQ] = useState("");
   const [corrections, setCorrections] = useState<Correction[]>([]);
@@ -38,7 +45,7 @@ export function Corpus({ canReview }: { canReview: boolean }) {
     <div className="space-y-5">
       {/* coverage per language */}
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {VERNACULARS.filter((v) => ["sat", "hoc", "unr", "kru", "khr", "nag"].includes(v.code)).map((v) => {
+        {VERNACULARS.filter((v) => (TARGET_CODES as string[]).includes(v.code)).map((v) => {
           const s = corpusStats(v.code as VernCode);
           return (
             <Card key={v.code} className="p-4">
@@ -59,6 +66,55 @@ export function Corpus({ canReview }: { canReview: boolean }) {
           );
         })}
       </div>
+
+      {/* where the corpus is failing real requests */}
+      {demand.length ? (
+        <Card>
+          <CardHeader
+            title="Unmet demand"
+            subtitle="What teachers asked for, versus what the corpus could answer — this is the funding case for native-speaker validation"
+            icon={<TrendingUp size={18} />}
+          />
+          <div className="overflow-x-auto scroll-slim">
+            <table className="w-full min-w-[560px] text-sm">
+              <thead>
+                <tr className="border-b text-left text-[13px] text-[var(--muted)]">
+                  <th className="px-5 py-2.5 font-medium">Language</th>
+                  <th className="px-3 py-2.5 font-medium">Requests</th>
+                  <th className="px-3 py-2.5 font-medium">Mean confidence</th>
+                  <th className="px-5 py-2.5 font-medium">Requests it could not answer</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y">
+                {demand.map((d) => (
+                  <tr key={d.code} className="hover:bg-[var(--surface-2)]">
+                    <td className="px-5 py-2.5 font-medium">{LANG_MAP[d.code]?.name ?? d.code}</td>
+                    <td className="px-3 py-2.5 tabular-nums">{d.requests}</td>
+                    <td className="px-3 py-2.5">
+                      <div className="flex items-center gap-2">
+                        <Meter
+                          className="w-24"
+                          value={d.avgConfidence * 100}
+                          tone={d.avgConfidence > 0.8 ? "good" : d.avgConfidence > 0.5 ? "warn" : "bad"}
+                          label={`${d.code} mean confidence`}
+                        />
+                        <span className="tabular-nums text-[var(--muted)]">
+                          {Math.round(d.avgConfidence * 100)}%
+                        </span>
+                      </div>
+                    </td>
+                    <td className="px-5 py-2.5">
+                      <Badge tone={d.unmetShare > 0.4 ? "bad" : d.unmetShare > 0.15 ? "warn" : "good"}>
+                        {Math.round(d.unmetShare * 100)}%
+                      </Badge>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Card>
+      ) : null}
 
       {/* pending corrections */}
       <Card>
@@ -121,7 +177,7 @@ export function Corpus({ canReview }: { canReview: boolean }) {
               </div>
               <div className="w-36">
                 <Select value={lang} onChange={(e) => setLang(e.target.value as VernCode)} className="h-9" aria-label="Language">
-                  {VERNACULARS.filter((v) => ["sat", "hoc", "unr", "kru", "khr", "nag"].includes(v.code)).map((v) => (
+                  {VERNACULARS.filter((v) => (TARGET_CODES as string[]).includes(v.code)).map((v) => (
                     <option key={v.code} value={v.code}>{v.name}</option>
                   ))}
                 </Select>
@@ -150,9 +206,9 @@ export function Corpus({ canReview }: { canReview: boolean }) {
                   </td>
                   <td className="px-3 py-2.5 text-[var(--muted)]">{e.cat}</td>
                   <td className="px-5 py-2.5">
-                    {!e.t[lang] ? (
+                    {statusOf(e, lang) === "missing" ? (
                       <Badge tone="bad">missing</Badge>
-                    ) : e.verified ? (
+                    ) : statusOf(e, lang) === "verified" ? (
                       <Badge tone="good">verified</Badge>
                     ) : (
                       <Badge tone="warn">needs review</Badge>

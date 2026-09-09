@@ -8,7 +8,7 @@ import {
 import { Badge, Button, Card, Meter, Select, cn } from "@/components/ui";
 import { LANGUAGES, LANG_MAP, VERNACULARS, langNative } from "@/lib/languages";
 import { translate, confidenceLabel, corpusStats, type TranslationResult } from "@/lib/translate/engine";
-import type { VernCode } from "@/lib/translate/lexicon";
+import { statusOf, type VernCode } from "@/lib/translate/lexicon";
 import { useSpeech } from "@/lib/hooks/use-speech";
 import { addCorrection } from "@/lib/corpus-store";
 
@@ -334,7 +334,7 @@ export function Translator({ defaultTarget = "sat" }: { defaultTarget?: string }
               <div key={g.en} className="rounded-xl border p-3">
                 <div className="flex items-start justify-between gap-2">
                   <p className="indic text-lg font-medium">{g.t[to as VernCode] ?? "—"}</p>
-                  {g.verified ? (
+                  {statusOf(g, to as VernCode) === "verified" ? (
                     <Badge tone="good">verified</Badge>
                   ) : (
                     <Badge tone="warn">review</Badge>
