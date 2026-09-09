@@ -1,0 +1,14 @@
+{
+  "name": "bhasha_setu_teachers",
+  "fields": [
+    { "name": "id", "type": "Row Number", "formula": "'tch-' + lpad(this, 3, '0')" },
+    { "name": "full_name", "type": "Full Name" },
+    { "name": "email", "type": "Email Address" },
+    { "name": "role", "type": "Custom List", "values": ["teacher"] },
+    { "name": "school_id", "type": "Custom List", "values": ["sch-001","sch-002","sch-003","sch-004","sch-005","sch-006","sch-007","sch-008","sch-009","sch-010","sch-011","sch-012","sch-013","sch-014"] },
+    { "name": "mother_tongue", "type": "Custom List", "values": ["sat","hoc","unr","kru","khr","nag","hi"] },
+    { "name": "years_experience", "type": "Number", "min": 1, "max": 28, "decimals": 0 },
+    { "name": "trained_in_mt", "type": "Boolean" },
+    { "name": "phone", "type": "Phone", "format": "+91 ##########" }
+  ]
+}

@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* ── design tokens ────────────────────────────────────────────────────── */
+:root {
+  --bg: #fbf9f5;
+  --surface: #ffffff;
+  --surface-2: #f4f1ea;
+  --border: #e5e0d5;
+  --border-strong: #d4cdbd;
+  --text: #1c1a17;
+  --muted: #6d6659;
+  --brand: #b4451f;        /* terracotta - Jharkhand soil */
+  --brand-soft: #fdf0e9;
+  --brand-ink: #7d2f13;
+  --accent: #2f6f4e;       /* sal forest green */
+  --accent-soft: #e8f2ec;
+  --warn: #b45309;
+  --warn-soft: #fef3e2;
+  --danger: #b4241f;
+  --danger-soft: #fdecea;
+  --shadow: 0 1px 2px rgba(28, 26, 23, .06), 0 8px 24px -12px rgba(28, 26, 23, .18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #16140f;
+    --surface: #201d17;
+    --surface-2: #2a261f;
+    --border: #3a352c;
+    --border-strong: #4a4438;
+    --text: #f2ede3;
+    --muted: #a79e8d;
+    --brand: #e2764a;
+    --brand-soft: #35211a;
+    --brand-ink: #f0a483;
+    --accent: #63b58a;
+    --accent-soft: #1c2c24;
+    --warn: #e0a355;
+    --warn-soft: #33260f;
+    --danger: #ef7a72;
+    --danger-soft: #331a18;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.7);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #16140f;
+  --surface: #201d17;
+  --surface-2: #2a261f;
+  --border: #3a352c;
+  --border-strong: #4a4438;
+  --text: #f2ede3;
+  --muted: #a79e8d;
+  --brand: #e2764a;
+  --brand-soft: #35211a;
+  --brand-ink: #f0a483;
+  --accent: #63b58a;
+  --accent-soft: #1c2c24;
+  --warn: #e0a355;
+  --warn-soft: #33260f;
+  --danger: #ef7a72;
+  --danger-soft: #331a18;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.7);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+}
+
+html { color-scheme: light dark; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), var(--font-deva), var(--font-olck),
+    ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Devanagari / Ol Chiki text needs a little more line height to breathe, and
+   must reach the Indic faces before the Latin one so glyphs are never tofu. */
+.indic {
+  font-family: var(--font-deva), var(--font-olck), var(--font-sans),
+    "Noto Sans Devanagari", "Noto Sans Ol Chiki", sans-serif;
+  line-height: 1.85;
+  font-feature-settings: "kern" 1;
+}
+
+::selection { background: var(--brand-soft); color: var(--brand-ink); }
+
+* { border-color: var(--border); }
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.fade-up { animation: fade-up .35s cubic-bezier(.2,.7,.3,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* thin, unobtrusive scrollbars inside panels */
+.scroll-slim::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-slim::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+.scroll-slim::-webkit-scrollbar-track { background: transparent; }

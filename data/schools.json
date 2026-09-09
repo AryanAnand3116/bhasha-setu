@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sch-001",
+    "name": "Utkramit Madhya Vidyalaya, Ichak",
+    "block": "Barhi",
+    "district": "Ranchi",
+    "dominant_language": "nag",
+    "students": 186,
+    "teachers": 5,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-002",
+    "name": "Utkramit Madhya Vidyalaya, Ormanjhi",
+    "block": "Jarmundi",
+    "district": "Dumka",
+    "dominant_language": "sat",
+    "students": 187,
+    "teachers": 7,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-003",
+    "name": "Rajkiya Prathmik Vidyalaya, Ormanjhi",
+    "block": "Bundu",
+    "district": "Khunti",
+    "dominant_language": "unr",
+    "students": 168,
+    "teachers": 3,
+    "connectivity": "offline"
+  },
+  {
+    "id": "sch-004",
+    "name": "Rajkiya Prathmik Vidyalaya, Bero",
+    "block": "Manoharpur",
+    "district": "Gumla",
+    "dominant_language": "kru",
+    "students": 203,
+    "teachers": 6,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-005",
+    "name": "Utkramit Madhya Vidyalaya, Chandwa",
+    "block": "Karra",
+    "district": "West Singhbhum",
+    "dominant_language": "hoc",
+    "students": 214,
+    "teachers": 7,
+    "connectivity": "offline"
+  },
+  {
+    "id": "sch-006",
+    "name": "Govt. Primary School, Litipara",
+    "block": "Barhi",
+    "district": "Simdega",
+    "dominant_language": "kru",
+    "students": 58,
+    "teachers": 5,
+    "connectivity": "online"
+  },
+  {
+    "id": "sch-007",
+    "name": "Govt. Primary School, Litipara",
+    "block": "Kanke",
+    "district": "Sahibganj",
+    "dominant_language": "sat",
+    "students": 83,
+    "teachers": 2,
+    "connectivity": "online"
+  },
+  {
+    "id": "sch-008",
+    "name": "Utkramit Madhya Vidyalaya, Rania",
+    "block": "Basia",
+    "district": "Hazaribagh",
+    "dominant_language": "khr",
+    "students": 250,
+    "teachers": 5,
+    "connectivity": "offline"
+  },
+  {
+    "id": "sch-009",
+    "name": "Utkramit Madhya Vidyalaya, Goilkera",
+    "block": "Torpa",
+    "district": "Bokaro",
+    "dominant_language": "khr",
+    "students": 207,
+    "teachers": 5,
+    "connectivity": "online"
+  },
+  {
+    "id": "sch-010",
+    "name": "Govt. Primary School, Goilkera",
+    "block": "Namkum",
+    "district": "Latehar",
+    "dominant_language": "nag",
+    "students": 72,
+    "teachers": 2,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-011",
+    "name": "Utkramit Madhya Vidyalaya, Patratu",
+    "block": "Basia",
+    "district": "Pakur",
+    "dominant_language": "sat",
+    "students": 229,
+    "teachers": 8,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-012",
+    "name": "Kasturba Gandhi Balika Vidyalaya, Barwadih",
+    "block": "Bundu",
+    "district": "Lohardaga",
+    "dominant_language": "kru",
+    "students": 78,
+    "teachers": 7,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-013",
+    "name": "Kasturba Gandhi Balika Vidyalaya, Goilkera",
+    "block": "Angara",
+    "district": "Saraikela",
+    "dominant_language": "hoc",
+    "students": 244,
+    "teachers": 8,
+    "connectivity": "intermittent"
+  },
+  {
+    "id": "sch-014",
+    "name": "Utkramit Madhya Vidyalaya, Sonahatu",
+    "block": "Bundu",
+    "district": "Giridih",
+    "dominant_language": "khr",
+    "students": 194,
+    "teachers": 7,
+    "connectivity": "intermittent"
+  }
+]

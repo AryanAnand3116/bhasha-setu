@@ -1,0 +1,13 @@
+{
+  "name": "Bhasha Setu — Mother-Tongue Learning",
+  "short_name": "Bhasha Setu",
+  "description": "Vernacular pedagogy and real-time translation for Jharkhand's primary classrooms.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#b4451f",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

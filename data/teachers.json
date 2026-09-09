@@ -1,0 +1,322 @@
+[
+  {
+    "id": "tch-001",
+    "full_name": "Ramesh Marandi",
+    "email": "ramesh.marandi@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-001",
+    "district": "Ranchi",
+    "mother_tongue": "hi",
+    "speaks": [
+      "nag",
+      "hi"
+    ],
+    "years_experience": 22,
+    "trained_in_mt": false,
+    "phone": "+91 9152081685"
+  },
+  {
+    "id": "tch-002",
+    "full_name": "Sarita Munda",
+    "email": "sarita.munda@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-002",
+    "district": "Dumka",
+    "mother_tongue": "hi",
+    "speaks": [
+      "sat",
+      "hi"
+    ],
+    "years_experience": 21,
+    "trained_in_mt": false,
+    "phone": "+91 7974808277"
+  },
+  {
+    "id": "tch-003",
+    "full_name": "Alok Munda",
+    "email": "alok.munda@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-003",
+    "district": "Khunti",
+    "mother_tongue": "unr",
+    "speaks": [
+      "unr",
+      "hi"
+    ],
+    "years_experience": 1,
+    "trained_in_mt": false,
+    "phone": "+91 7321537682"
+  },
+  {
+    "id": "tch-004",
+    "full_name": "Nutan Kandulna",
+    "email": "nutan.kandulna@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-004",
+    "district": "Gumla",
+    "mother_tongue": "hi",
+    "speaks": [
+      "kru",
+      "hi"
+    ],
+    "years_experience": 17,
+    "trained_in_mt": true,
+    "phone": "+91 8989379481"
+  },
+  {
+    "id": "tch-005",
+    "full_name": "Premchand Ekka",
+    "email": "premchand.ekka@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-005",
+    "district": "West Singhbhum",
+    "mother_tongue": "hoc",
+    "speaks": [
+      "hoc",
+      "hi"
+    ],
+    "years_experience": 22,
+    "trained_in_mt": false,
+    "phone": "+91 9445435050"
+  },
+  {
+    "id": "tch-006",
+    "full_name": "Sabita Ekka",
+    "email": "sabita.ekka@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-006",
+    "district": "Simdega",
+    "mother_tongue": "hi",
+    "speaks": [
+      "kru",
+      "hi"
+    ],
+    "years_experience": 20,
+    "trained_in_mt": false,
+    "phone": "+91 8833208287"
+  },
+  {
+    "id": "tch-007",
+    "full_name": "Vinod Hembrom",
+    "email": "vinod.hembrom@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-007",
+    "district": "Sahibganj",
+    "mother_tongue": "sat",
+    "speaks": [
+      "sat",
+      "hi"
+    ],
+    "years_experience": 24,
+    "trained_in_mt": true,
+    "phone": "+91 9989206317"
+  },
+  {
+    "id": "tch-008",
+    "full_name": "Kalpana Hembrom",
+    "email": "kalpana.hembrom@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-008",
+    "district": "Hazaribagh",
+    "mother_tongue": "khr",
+    "speaks": [
+      "khr",
+      "hi"
+    ],
+    "years_experience": 4,
+    "trained_in_mt": true,
+    "phone": "+91 8762888130"
+  },
+  {
+    "id": "tch-009",
+    "full_name": "Ashok Oraon",
+    "email": "ashok.oraon@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-009",
+    "district": "Bokaro",
+    "mother_tongue": "hi",
+    "speaks": [
+      "khr",
+      "hi"
+    ],
+    "years_experience": 14,
+    "trained_in_mt": false,
+    "phone": "+91 9113558554"
+  },
+  {
+    "id": "tch-010",
+    "full_name": "Meena Bhagat",
+    "email": "meena.bhagat@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-010",
+    "district": "Latehar",
+    "mother_tongue": "hi",
+    "speaks": [
+      "nag",
+      "hi"
+    ],
+    "years_experience": 2,
+    "trained_in_mt": false,
+    "phone": "+91 8324103822"
+  },
+  {
+    "id": "tch-011",
+    "full_name": "Jagdish Oraon",
+    "email": "jagdish.oraon@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-011",
+    "district": "Pakur",
+    "mother_tongue": "hi",
+    "speaks": [
+      "sat",
+      "hi"
+    ],
+    "years_experience": 22,
+    "trained_in_mt": false,
+    "phone": "+91 9191748155"
+  },
+  {
+    "id": "tch-012",
+    "full_name": "Renu Ekka",
+    "email": "renu.ekka@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-012",
+    "district": "Lohardaga",
+    "mother_tongue": "kru",
+    "speaks": [
+      "kru",
+      "hi"
+    ],
+    "years_experience": 17,
+    "trained_in_mt": true,
+    "phone": "+91 7293403403"
+  },
+  {
+    "id": "tch-013",
+    "full_name": "Shyam Murmu",
+    "email": "shyam.murmu@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-013",
+    "district": "Saraikela",
+    "mother_tongue": "hoc",
+    "speaks": [
+      "hoc",
+      "hi"
+    ],
+    "years_experience": 28,
+    "trained_in_mt": true,
+    "phone": "+91 8445810698"
+  },
+  {
+    "id": "tch-014",
+    "full_name": "Anjali Marandi",
+    "email": "anjali.marandi@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-014",
+    "district": "Giridih",
+    "mother_tongue": "khr",
+    "speaks": [
+      "khr",
+      "hi"
+    ],
+    "years_experience": 11,
+    "trained_in_mt": false,
+    "phone": "+91 7981659445"
+  },
+  {
+    "id": "tch-015",
+    "full_name": "Mohan Lakra",
+    "email": "mohan.lakra@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-001",
+    "district": "Ranchi",
+    "mother_tongue": "nag",
+    "speaks": [
+      "nag",
+      "hi"
+    ],
+    "years_experience": 26,
+    "trained_in_mt": false,
+    "phone": "+91 8020339629"
+  },
+  {
+    "id": "tch-016",
+    "full_name": "Pushpa Mahto",
+    "email": "pushpa.mahto@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-002",
+    "district": "Dumka",
+    "mother_tongue": "hi",
+    "speaks": [
+      "sat",
+      "hi"
+    ],
+    "years_experience": 9,
+    "trained_in_mt": true,
+    "phone": "+91 7019063557"
+  },
+  {
+    "id": "tch-017",
+    "full_name": "Naresh Tudu",
+    "email": "naresh.tudu@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-003",
+    "district": "Khunti",
+    "mother_tongue": "hi",
+    "speaks": [
+      "unr",
+      "hi"
+    ],
+    "years_experience": 2,
+    "trained_in_mt": false,
+    "phone": "+91 9694907528"
+  },
+  {
+    "id": "tch-018",
+    "full_name": "Geeta Purty",
+    "email": "geeta.purty@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-004",
+    "district": "Gumla",
+    "mother_tongue": "hi",
+    "speaks": [
+      "kru",
+      "hi"
+    ],
+    "years_experience": 10,
+    "trained_in_mt": false,
+    "phone": "+91 7573997847"
+  },
+  {
+    "id": "tch-019",
+    "full_name": "Sudhir Ekka",
+    "email": "sudhir.ekka@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-005",
+    "district": "West Singhbhum",
+    "mother_tongue": "hoc",
+    "speaks": [
+      "hoc",
+      "hi"
+    ],
+    "years_experience": 21,
+    "trained_in_mt": false,
+    "phone": "+91 9988723701"
+  },
+  {
+    "id": "tch-020",
+    "full_name": "Kavita Tudu",
+    "email": "kavita.tudu@jharkhand.gov.in",
+    "role": "teacher",
+    "school_id": "sch-006",
+    "district": "Simdega",
+    "mother_tongue": "hi",
+    "speaks": [
+      "kru",
+      "hi"
+    ],
+    "years_experience": 23,
+    "trained_in_mt": true,
+    "phone": "+91 9840627086"
+  }
+]

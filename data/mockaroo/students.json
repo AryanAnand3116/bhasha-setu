@@ -1,0 +1,18 @@
+{
+  "name": "bhasha_setu_students",
+  "note": "Paste these fields into the Mockaroo schema designer, or let scripts/generate-data.mjs POST them to the API with MOCKAROO_API_KEY set.",
+  "fields": [
+    { "name": "id", "type": "Row Number", "formula": "'stu-' + lpad(this, 4, '0')" },
+    { "name": "full_name", "type": "Full Name" },
+    { "name": "gender", "type": "Custom List", "values": ["M", "F"] },
+    { "name": "grade", "type": "Number", "min": 1, "max": 5, "decimals": 0 },
+    { "name": "school_id", "type": "Custom List", "values": ["sch-001","sch-002","sch-003","sch-004","sch-005","sch-006","sch-007","sch-008","sch-009","sch-010","sch-011","sch-012","sch-013","sch-014"] },
+    { "name": "mother_tongue", "type": "Custom List", "values": ["sat","hoc","unr","kru","khr","nag"] },
+    { "name": "attendance_pct", "type": "Number", "min": 52, "max": 99, "decimals": 0 },
+    { "name": "comprehension_score", "type": "Number", "min": 55, "max": 99, "decimals": 0 },
+    { "name": "hindi_readiness", "type": "Number", "min": 12, "max": 97, "decimals": 0 },
+    { "name": "lessons_completed", "type": "Number", "min": 0, "max": 12, "decimals": 0 },
+    { "name": "last_active", "type": "Datetime", "min": "07/20/2026", "max": "09/09/2026", "format": "%Y-%m-%dT%H:%M:%SZ" },
+    { "name": "guardian_phone", "type": "Phone", "format": "+91 ##########" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bhasha_setu_progress",
+  "fields": [
+    { "name": "id", "type": "Row Number", "formula": "'prg-' + lpad(this, 5, '0')" },
+    { "name": "student_id", "type": "Formula", "value": "'stu-' + lpad(random(1,240), 4, '0')" },
+    { "name": "lesson_id", "type": "Custom List", "values": ["ls-jal-jangal","ls-ginti-1-10","ls-mera-parivar","ls-baha-parab","ls-sarir-ke-ang","ls-akar-aur-rang","ls-jod-ghatav","ls-mausam","ls-swachhta","ls-pashu-pakshi","ls-kahani-khargosh","ls-hamara-gaon"] },
+    { "name": "score", "type": "Number", "min": 20, "max": 100, "decimals": 0 },
+    { "name": "time_spent_min", "type": "Number", "min": 4, "max": 32, "decimals": 0 },
+    { "name": "completed_at", "type": "Datetime", "min": "07/11/2026", "max": "09/09/2026", "format": "%Y-%m-%dT%H:%M:%SZ" },
+    { "name": "offline_sync", "type": "Boolean" }
+  ]
+}

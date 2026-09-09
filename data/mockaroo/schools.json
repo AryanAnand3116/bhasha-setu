@@ -1,0 +1,13 @@
+{
+  "name": "bhasha_setu_schools",
+  "fields": [
+    { "name": "id", "type": "Row Number", "formula": "'sch-' + lpad(this, 3, '0')" },
+    { "name": "name", "type": "Custom List", "values": ["Rajkiya Prathmik Vidyalaya","Utkramit Madhya Vidyalaya","Govt. Primary School","Kasturba Gandhi Balika Vidyalaya"] },
+    { "name": "block", "type": "Custom List", "values": ["Angara","Bundu","Silli","Kanke","Namkum","Jarmundi","Torpa","Karra","Basia","Manoharpur","Chakradharpur","Barhi"] },
+    { "name": "district", "type": "Custom List", "values": ["Ranchi","Dumka","Khunti","Gumla","West Singhbhum","Simdega","Sahibganj","Hazaribagh","Bokaro","Latehar","Pakur","Lohardaga","Saraikela","Giridih"] },
+    { "name": "dominant_language", "type": "Custom List", "values": ["sat","hoc","unr","kru","khr","nag"] },
+    { "name": "students", "type": "Number", "min": 48, "max": 260, "decimals": 0 },
+    { "name": "teachers", "type": "Number", "min": 2, "max": 9, "decimals": 0 },
+    { "name": "connectivity", "type": "Custom List", "values": ["offline","intermittent","online"] }
+  ]
+}
